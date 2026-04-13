@@ -1,0 +1,1102 @@
+Model ID,Model Type,Task (Pipeline),Training Datasets,Params,Size (MB),Creation Date,Downloads,Pretrained Languages,Original Dim
+sentence-transformers/all-MiniLM-L6-v2,bert,sentence-similarity,"['s2orc', 'flax-sentence-embeddings/stackexchange_xml', 'ms_marco', 'gooaq', 'yahoo_answers_topics', 'code_search_net', 'search_qa', 'eli5', 'snli', 'multi_nli', 'wikihow', 'natural_questions', 'trivia_qa', 'embedding-data/sentence-compression', 'embedding-data/flickr30k-captions', 'embedding-data/altlex', 'embedding-data/simple-wiki', 'embedding-data/QQP', 'embedding-data/SPECTER', 'embedding-data/PAQ_pairs', 'embedding-data/WikiAnswers']",22.7M,86.66,2022-03-02,148188690,en,384
+sentence-transformers/all-mpnet-base-v2,mpnet,sentence-similarity,"['s2orc', 'flax-sentence-embeddings/stackexchange_xml', 'ms_marco', 'gooaq', 'yahoo_answers_topics', 'code_search_net', 'search_qa', 'eli5', 'snli', 'multi_nli', 'wikihow', 'natural_questions', 'trivia_qa', 'embedding-data/sentence-compression', 'embedding-data/flickr30k-captions', 'embedding-data/altlex', 'embedding-data/simple-wiki', 'embedding-data/QQP', 'embedding-data/SPECTER', 'embedding-data/PAQ_pairs', 'embedding-data/WikiAnswers']",109.5M,417.68,2022-03-02,21931330,en,768
+sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,bert,sentence-similarity,[],117.7M,448.84,2022-03-02,14700099,"multilingual, ar, bg, ca, cs, da, de, el, en, es, et, fa, fi, fr, gl, gu, he, hi, hr, hu, hy, id, it, ja, ka, ko, ku, lt, lv, mk, mn, mr, ms, my, nb, nl, pl, pt, ro, ru, sk, sl, sq, sr, sv, th, tr, uk, ur, vi",384
+sentence-transformers/gtr-t5-base,t5,sentence-similarity,[],109.6M,211.36,2022-03-02,7132171,en,768
+BAAI/bge-m3,xlm-roberta,sentence-similarity,[],567.8M (Est),2165.93,2024-01-27,7058209,,1024
+sentence-transformers/paraphrase-multilingual-mpnet-base-v2,xlm-roberta,sentence-similarity,[],278.0M,1060.68,2022-03-02,6413607,"multilingual, ar, bg, ca, cs, da, de, el, en, es, et, fa, fi, fr, gl, gu, he, hi, hr, hu, hy, id, it, ja, ka, ko, ku, lt, lv, mk, mn, mr, ms, my, nb, nl, pl, pt, ro, ru, sk, sl, sq, sr, sv, th, tr, uk, ur, vi",768
+sentence-transformers/multi-qa-mpnet-base-dot-v1,mpnet,sentence-similarity,"['flax-sentence-embeddings/stackexchange_xml', 'ms_marco', 'gooaq', 'yahoo_answers_topics', 'search_qa', 'eli5', 'natural_questions', 'trivia_qa', 'embedding-data/QQP', 'embedding-data/PAQ_pairs', 'embedding-data/Amazon-QA', 'embedding-data/WikiAnswers']",109.5M,417.68,2022-03-02,5072316,en,768
+Qwen/Qwen3-Embedding-0.6B,qwen3,feature-extraction,[],595.8M,1136.39,2025-06-03,5009701,,1024
+BAAI/bge-large-en-v1.5,bert,feature-extraction,[],335.1M,1278.51,2023-09-12,4816720,en,1024
+Alibaba-NLP/gte-large-en-v1.5,new,sentence-similarity,['allenai/c4'],434.1M,1656.14,2024-04-20,4038274,en,1024
+BAAI/bge-base-en-v1.5,bert,feature-extraction,[],109.5M,417.67,2023-09-11,3908894,en,768
+BAAI/bge-small-en-v1.5,bert,feature-extraction,[],33.4M,127.28,2023-09-12,3674059,en,384
+sentence-transformers/all-MiniLM-L12-v2,bert,sentence-similarity,"['s2orc', 'flax-sentence-embeddings/stackexchange_xml', 'ms_marco', 'gooaq', 'yahoo_answers_topics', 'code_search_net', 'search_qa', 'eli5', 'snli', 'multi_nli', 'wikihow', 'natural_questions', 'trivia_qa', 'embedding-data/sentence-compression', 'embedding-data/flickr30k-captions', 'embedding-data/altlex', 'embedding-data/simple-wiki', 'embedding-data/QQP', 'embedding-data/SPECTER', 'embedding-data/PAQ_pairs', 'embedding-data/WikiAnswers']",33.4M,127.28,2022-03-02,3384807,en,384
+sentence-transformers/msmarco-distilbert-base-tas-b,distilbert,sentence-similarity,['ms_marco'],66.4M,253.16,2022-03-02,3357693,en,768
+sentence-transformers/paraphrase-MiniLM-L6-v2,bert,sentence-similarity,[],22.7M,86.66,2022-03-02,3104695,,384
+intfloat/multilingual-e5-large,xlm-roberta,feature-extraction,[],559.9M,2135.86,2023-06-30,3027841,"multilingual, af, am, ar, as, az, be, bg, bn, br, bs, ca, cs, cy, da, de, el, en, eo, es, et, eu, fa, fi, fr, fy, ga, gd, gl, gu, ha, he, hi, hr, hu, hy, id, is, it, ja, jv, ka, kk, km, kn, ko, ku, ky, la, lo, lt, lv, mg, mk, ml, mn, mr, ms, my, ne, nl, no, om, or, pa, pl, ps, pt, ro, ru, sa, sd, si, sk, sl, so, sq, sr, su, sv, sw, ta, te, th, tl, tr, ug, uk, ur, uz, vi, xh, yi, zh",1024
+intfloat/multilingual-e5-small,bert,sentence-similarity,[],117.7M,448.84,2023-06-30,2154690,"multilingual, af, am, ar, as, az, be, bg, bn, br, bs, ca, cs, cy, da, de, el, en, eo, es, et, eu, fa, fi, fr, fy, ga, gd, gl, gu, ha, he, hi, hr, hu, hy, id, is, it, ja, jv, ka, kk, km, kn, ko, ku, ky, la, lo, lt, lv, mg, mk, ml, mn, mr, ms, my, ne, nl, no, om, or, pa, pl, ps, pt, ro, ru, sa, sd, si, sk, sl, so, sq, sr, su, sv, sw, ta, te, th, tl, tr, ug, uk, ur, uz, vi, xh, yi, zh",384
+mixedbread-ai/mxbai-embed-large-v1,bert,feature-extraction,[],335.1M,639.27,2024-03-07,2015978,en,1024
+intfloat/multilingual-e5-base,xlm-roberta,sentence-similarity,[],278.0M,1060.68,2023-05-19,1808309,"multilingual, af, am, ar, as, az, be, bg, bn, br, bs, ca, cs, cy, da, de, el, en, eo, es, et, eu, fa, fi, fr, fy, ga, gd, gl, gu, ha, he, hi, hr, hu, hy, id, is, it, ja, jv, ka, kk, km, kn, ko, ku, ky, la, lo, lt, lv, mg, mk, ml, mn, mr, ms, my, ne, nl, no, om, or, pa, pl, ps, pt, ro, ru, sa, sd, si, sk, sl, so, sq, sr, su, sv, sw, ta, te, th, tl, tr, ug, uk, ur, uz, vi, xh, yi, zh",768
+nomic-ai/nomic-embed-text-v1.5,nomic_bert,sentence-similarity,[],136.7M,521.6,2024-02-10,1800529,en,768
+sentence-transformers/paraphrase-mpnet-base-v2,mpnet,sentence-similarity,[],109.5M,417.68,2022-03-02,1649706,,768
+Alibaba-NLP/gte-multilingual-base,new,sentence-similarity,[],305.4M,582.46,2024-07-20,1634286,"af, ar, az, be, bg, bn, ca, ceb, cs, cy, da, de, el, en, es, et, eu, fa, fi, fr, gl, gu, he, hi, hr, ht, hu, hy, id, is, it, ja, jv, ka, kk, km, kn, ko, ky, lo, lt, lv, mk, ml, mn, mr, ms, my, ne, nl, no, pa, pl, pt, qu, ro, ru, si, sk, sl, so, sq, sr, sv, sw, ta, te, th, tl, tr, uk, ur, vi, yo, zh",768
+intfloat/e5-base-v2,bert,sentence-similarity,[],109.5M,417.67,2023-05-19,1630252,en,768
+Snowflake/snowflake-arctic-embed-l-v2.0,xlm-roberta,sentence-similarity,[],567.8M,2165.86,2024-11-08,1628859,"af, ar, az, be, bg, bn, ca, ceb, cs, cy, da, de, el, en, es, et, eu, fa, fi, fr, gl, gu, he, hi, hr, ht, hu, hy, id, is, it, ja, jv, ka, kk, km, kn, ko, ky, lo, lt, lv, mk, ml, mn, mr, ms, my, ne, nl, pa, pl, pt, qu, ro, ru, si, sk, sl, so, sq, sr, sv, sw, ta, te, th, tl, tr, uk, ur, vi, yo, zh",1024
+sentence-transformers/multi-qa-MiniLM-L6-cos-v1,bert,sentence-similarity,"['flax-sentence-embeddings/stackexchange_xml', 'ms_marco', 'gooaq', 'yahoo_answers_topics', 'search_qa', 'eli5', 'natural_questions', 'trivia_qa', 'embedding-data/QQP', 'embedding-data/PAQ_pairs', 'embedding-data/Amazon-QA', 'embedding-data/WikiAnswers']",22.7M,86.66,2022-03-02,1370892,en,384
+WhereIsAI/UAE-Large-V1,bert,feature-extraction,[],335.1M,1278.51,2023-12-04,1324173,en,1024
+intfloat/multilingual-e5-large-instruct,xlm-roberta,feature-extraction,[],559.9M,1067.95,2024-02-08,1314137,"multilingual, af, am, ar, as, az, be, bg, bn, br, bs, ca, cs, cy, da, de, el, en, eo, es, et, eu, fa, fi, fr, fy, ga, gd, gl, gu, ha, he, hi, hr, hu, hy, id, is, it, ja, jv, ka, kk, km, kn, ko, ku, ky, la, lo, lt, lv, mg, mk, ml, mn, mr, ms, my, ne, nl, no, om, or, pa, pl, ps, pt, ro, ru, sa, sd, si, sk, sl, so, sq, sr, su, sv, sw, ta, te, th, tl, tr, ug, uk, ur, uz, vi, xh, yi, zh",1024
+sentence-transformers/stsb-xlm-r-multilingual,xlm-roberta,sentence-similarity,[],278.0M,1060.68,2022-03-02,1006827,,768
+minishlab/potion-base-32M,model2vec,,[],32.3M,123.22,2025-01-22,944035,,512
+intfloat/e5-large-v2,bert,sentence-similarity,[],335.1M,1278.51,2023-05-19,939201,en,1024
+thenlper/gte-large,bert,sentence-similarity,[],335.1M,639.28,2023-07-27,932465,en,1024
+sentence-transformers/LaBSE,bert,sentence-similarity,[],470.9M,1798.72,2022-03-02,918477,"multilingual, af, sq, am, ar, hy, as, az, eu, be, bn, bs, bg, my, ca, ceb, zh, co, hr, cs, da, nl, en, eo, et, fi, fr, fy, gl, ka, de, el, gu, ht, ha, haw, he, hi, hmn, hu, is, ig, id, ga, it, ja, jv, kn, kk, km, rw, ko, ku, ky, lo, la, lv, lt, lb, mk, mg, ms, ml, mt, mi, mr, mn, ne, no, ny, or, fa, pl, pt, pa, ro, ru, sm, gd, sr, st, sn, si, sk, sl, so, es, su, sw, sv, tl, tg, ta, tt, te, th, bo, tr, tk, ug, uk, ur, uz, vi, cy, wo, xh, yi, yo, zu",768
+sentence-transformers/distiluse-base-multilingual-cased-v2,distilbert,sentence-similarity,[],134.7M,515.48,2022-03-02,865917,"multilingual, ar, bg, ca, cs, da, de, el, en, es, et, fa, fi, fr, gl, gu, he, hi, hr, hu, hy, id, it, ja, ka, ko, ku, lt, lv, mk, mn, mr, ms, my, nb, nl, pl, pt, ro, ru, sk, sl, sq, sr, sv, th, tr, uk, ur, vi",512
+dunzhang/stella-mrl-large-zh-v3.5-1792d,bert,sentence-similarity,[],325.5M,1248.82,2024-02-27,791265,,1792
+sentence-transformers/distiluse-base-multilingual-cased-v1,distilbert,sentence-similarity,[],134.7M,515.48,2022-03-02,776398,"multilingual, ar, zh, nl, en, fr, de, it, ko, pl, pt, ru, es, tr",512
+nomic-ai/nomic-embed-text-v1,nomic_bert,sentence-similarity,[],136.7M,521.6,2024-01-31,725653,en,768
+thenlper/gte-small,bert,sentence-similarity,[],33.4M,63.65,2023-07-27,707561,en,384
+sentence-transformers/all-roberta-large-v1,roberta,sentence-similarity,[],355.4M,1355.64,2022-03-02,693391,en,1024
+BAAI/bge-large-zh-v1.5,bert,feature-extraction,[],325.6M (Est),1241.89,2023-09-12,684160,zh,1024
+cointegrated/rubert-tiny2,bert,sentence-similarity,[],29.4M,112.08,2022-03-02,658237,ru,312
+google/embeddinggemma-300m,Unknown,sentence-similarity,[],307.6M (Est),1173.36,2025-07-17,656105,,768
+sentence-transformers/paraphrase-MiniLM-L3-v2,bert,sentence-similarity,"['flax-sentence-embeddings/stackexchange_xml', 's2orc', 'ms_marco', 'wiki_atomic_edits', 'snli', 'multi_nli', 'embedding-data/altlex', 'embedding-data/simple-wiki', 'embedding-data/flickr30k-captions', 'embedding-data/coco_captions', 'embedding-data/sentence-compression', 'embedding-data/QQP', 'yahoo_answers_topics']",17.4M,66.35,2022-03-02,630282,,384
+Qwen/Qwen3-Embedding-8B,qwen3,feature-extraction,[],7.57B,14433.51,2025-06-03,614485,,4096
+BAAI/bge-multilingual-gemma2,gemma2,feature-extraction,[],9.24B,35254.39,2024-07-25,571663,,3584
+sentence-transformers/multi-qa-mpnet-base-cos-v1,mpnet,sentence-similarity,[],109.5M,417.68,2022-03-02,564105,en,768
+Snowflake/snowflake-arctic-embed-m,bert,sentence-similarity,[],108.9M,415.41,2024-04-11,533871,,768
+sentence-transformers/bert-base-nli-mean-tokens,bert,sentence-similarity,[],109.5M,417.67,2022-03-02,512730,,768
+sentence-transformers/msmarco-MiniLM-L12-cos-v5,bert,sentence-similarity,[],33.4M,127.28,2022-03-02,493611,en,384
+snunlp/KR-SBERT-V40K-klueNLI-augSTS,bert,sentence-similarity,[],116.8M (Est),445.47,2022-05-03,450293,ko,768
+hkunlp/instructor-xl,t5,sentence-similarity,[],1.24B (Est),4736.76,2022-12-20,444542,en,768
+intfloat/e5-large,bert,sentence-similarity,[],335.1M,1278.51,2022-12-26,417568,en,1024
+nomic-ai/nomic-embed-text-v2-moe,nomic_bert,sentence-similarity,[],475.3M,1813.11,2025-02-07,372600,"en, es, fr, de, it, pt, pl, nl, tr, ja, vi, ru, id, ar, cs, ro, sv, el, uk, zh, hu, da, no, hi, fi, bg, ko, sk, th, he, ca, lt, fa, ms, sl, lv, mr, bn, sq, cy, be, ml, kn, mk, ur, fy, te, eu, sw, so, sd, uz, co, hr, gu, ce, eo, jv, la, zu, mn, si, ga, ky, tg, my, km, mg, pa, sn, ha, ht, su, gd, ny, ps, ku, am, ig, lo, mi, nn, sm, yi, st, tl, xh, yo, af, ta, tn, ug, az, ba, bs, dv, et, gl, gn, gv, hy",768
+Qwen/Qwen3-Embedding-4B,qwen3,feature-extraction,[],4.02B,7670.97,2025-06-03,371054,,2560
+sentence-transformers/msmarco-bert-base-dot-v5,bert,sentence-similarity,[],109.5M,417.67,2022-03-02,369474,en,768
+sentence-transformers/all-distilroberta-v1,roberta,sentence-similarity,"['s2orc', 'flax-sentence-embeddings/stackexchange_xml', 'ms_marco', 'gooaq', 'yahoo_answers_topics', 'code_search_net', 'search_qa', 'eli5', 'snli', 'multi_nli', 'wikihow', 'natural_questions', 'trivia_qa', 'embedding-data/sentence-compression', 'embedding-data/flickr30k-captions', 'embedding-data/altlex', 'embedding-data/simple-wiki', 'embedding-data/QQP', 'embedding-data/SPECTER', 'embedding-data/PAQ_pairs', 'embedding-data/WikiAnswers']",82.1M,313.27,2022-03-02,365101,en,768
+Alibaba-NLP/gte-base-en-v1.5,new,sentence-similarity,[],136.8M,521.77,2024-04-20,345971,en,768
+sentence-transformers/stsb-roberta-base,roberta,sentence-similarity,[],124.6M,475.51,2022-03-02,324059,,768
+TencentBAC/Conan-embedding-v1,bert,,[],325.5M,1248.82,2024-08-22,322584,zh,1792
+shibing624/text2vec-base-chinese,bert,sentence-similarity,['shibing624/nli_zh'],102.3M,390.15,2022-03-02,311930,zh,768
+minishlab/potion-base-8M,model2vec,,[],7.6M,28.84,2024-10-29,304958,,256
+jhgan/ko-sroberta-multitask,roberta,sentence-similarity,[],110.6M (Est),422.06,2022-03-02,297252,ko,768
+pritamdeka/S-Biomed-Roberta-snli-multinli-stsb,roberta,sentence-similarity,[],124.7M (Est),475.56,2022-03-02,287036,,768
+sentence-transformers/distilbert-base-nli-mean-tokens,distilbert,feature-extraction,[],66.4M,253.16,2022-03-02,277356,,768
+intfloat/e5-mistral-7b-instruct,mistral,feature-extraction,[],7.11B,13562.54,2023-12-20,274402,en,4096
+intfloat/e5-small-v2,bert,sentence-similarity,[],33.4M,127.28,2023-05-19,269611,en,384
+hkunlp/instructor-large,t5,sentence-similarity,[],335.7M (Est),1280.76,2022-12-20,268889,en,768
+TechWolf/JobBERT-v2,mpnet,sentence-similarity,[],109.5M,423.69,2024-12-21,250726,en,1024
+jinaai/jina-embeddings-v2-base-zh,bert,feature-extraction,[],160.8M,306.75,2024-01-10,235129,"en, zh",768
+intfloat/e5-small,bert,sentence-similarity,[],33.4M,127.28,2022-12-07,233503,en,384
+sentence-transformers/paraphrase-albert-small-v2,albert,sentence-similarity,"['flax-sentence-embeddings/stackexchange_xml', 's2orc', 'ms_marco', 'wiki_atomic_edits', 'snli', 'multi_nli', 'embedding-data/altlex', 'embedding-data/simple-wiki', 'embedding-data/flickr30k-captions', 'embedding-data/coco_captions', 'embedding-data/sentence-compression', 'embedding-data/QQP', 'yahoo_answers_topics']",11.7M,44.58,2022-03-02,233336,,768
+OrcaDB/gte-base-en-v1.5,new,sentence-similarity,[],136.8M,521.77,2024-11-08,229809,en,768
+avsolatorio/GIST-small-Embedding-v0,bert,sentence-similarity,[],33.4M,127.28,2024-02-03,223380,en,384
+sdadas/mmlw-retrieval-roberta-large,roberta,sentence-similarity,[],435.0M,829.67,2023-10-18,220283,pl,1024
+KDHyun08/TAACO_STS,bert,sentence-similarity,[],110.6M (Est),422.04,2022-07-25,213510,ko,768
+sentence-transformers/paraphrase-xlm-r-multilingual-v1,xlm-roberta,sentence-similarity,[],278.0M,1060.68,2022-03-02,210668,,768
+mixedbread-ai/deepset-mxbai-embed-de-large-v1,xlm-roberta,feature-extraction,[],487.1M,929.05,2024-07-12,208755,"de, en",1024
+sentence-transformers/msmarco-distilbert-base-v4,distilbert,sentence-similarity,[],66.4M,253.16,2022-03-02,207554,,768
+LazarusNLP/all-indo-e5-small-v4,bert,sentence-similarity,"['indonli', 'indolem/indo_story_cloze', 'unicamp-dl/mmarco', 'miracl/miracl', 'nthakur/swim-ir-monolingual', 'LazarusNLP/multilingual-NLI-26lang-2mil7-id', 'SEACrowd/wrete', 'SEACrowd/indolem_ntp', 'khalidalt/tydiqa-goldp', 'SEACrowd/facqa', 'indonesian-nlp/lfqa_id', 'jakartaresearch/indoqa', 'jakartaresearch/id-paraphrase-detection']",117.7M,448.83,2024-05-15,200259,,384
+Snowflake/snowflake-arctic-embed-xs,bert,sentence-similarity,[],22.6M,86.09,2024-04-12,194987,,384
+ai-forever/FRIDA,t5,feature-extraction,['ai-forever/solyanka'],823.4M,3141.05,2024-12-26,187710,"ru, en",1536
+minishlab/potion-multilingual-128M,model2vec,,[],128.1M,488.63,2025-05-22,174088,"en, multilingual, af, am, ar, az, be, bg, bn, ca, ceb, co, cs, cy, da, de, el, eo, es, et, eu, fa, fi, fil, fr, fy, ga, gd, gl, gu, ha, haw, hi, hmn, ht, hu, hy, id, ig, is, it, iw, ja, jv, ka, kk, km, kn, ko, ku, ky, la, lb, lo, lt, lv, mg, mi, mk, ml, mn, mr, ms, mt, my, ne, nl, no, ny, pa, pl, ps, pt, ro, ru, sd, si, sk, sl, sm, sn, so, sq, sr, st, su, sv, sw, ta, te, tg, th, tr, uk, ur, uz, vi, xh, yi, yo, zh, zu",256
+nomic-ai/CodeRankEmbed,nomic_bert,,[],136.7M,521.6,2024-11-03,171790,,768
+ai-forever/ru-en-RoSBERTa,roberta,feature-extraction,[],403.7M,1540.07,2024-07-29,168795,"ru, en",1024
+jinaai/jina-embeddings-v2-base-en,bert,feature-extraction,['allenai/c4'],137.4M,262.03,2023-09-27,166083,en,768
+sentence-transformers/distiluse-base-multilingual-cased,distilbert,sentence-similarity,[],134.7M,515.48,2022-03-02,162376,multilingual,512
+NeuML/pubmedbert-base-embeddings,bert,sentence-similarity,[],109.5M,417.66,2023-10-18,159312,en,768
+Snowflake/snowflake-arctic-embed-s,bert,sentence-similarity,[],33.2M,126.72,2024-04-12,157007,,384
+TaylorAI/bge-micro-v2,bert,sentence-similarity,[],17.4M,33.17,2023-10-11,152776,,384
+nlpai-lab/KURE-v1,xlm-roberta,feature-extraction,[],567.8M,2165.86,2024-12-18,150801,,1024
+Lajavaness/bilingual-embedding-large,bilingual,sentence-similarity,[],559.9M,2135.86,2024-06-24,149552,"fr, en",1024
+sentence-transformers/multi-qa-distilbert-cos-v1,distilbert,sentence-similarity,"['flax-sentence-embeddings/stackexchange_xml', 'ms_marco', 'gooaq', 'yahoo_answers_topics', 'search_qa', 'eli5', 'natural_questions', 'trivia_qa', 'embedding-data/QQP', 'embedding-data/PAQ_pairs', 'embedding-data/Amazon-QA', 'embedding-data/WikiAnswers']",66.4M,253.16,2022-03-02,149029,en,768
+intfloat/e5-base,bert,sentence-similarity,[],109.5M,417.67,2022-12-26,142523,en,768
+dragonkue/BGE-m3-ko,xlm-roberta,sentence-similarity,[],567.8M,2165.86,2024-09-17,142287,"ko, en",1024
+DMetaSoul/sbert-chinese-general-v2,bert,sentence-similarity,[],102.3M (Est),390.2,2022-03-25,139646,,768
+thenlper/gte-base,bert,sentence-similarity,[],109.5M,208.85,2023-07-27,139169,en,768
+nvidia/llama-embed-nemotron-8b,llama_bidirec,feature-extraction,[],7.50B,14314.54,2025-10-07,132780,multilingual,4096
+deepvk/USER-bge-m3,xlm-roberta,sentence-similarity,"['deepvk/ru-HNP', 'deepvk/ru-WANLI', 'Shitao/bge-m3-data', 'RussianNLP/russian_super_glue', 'reciTAL/mlsum', 'Milana/russian_keywords', 'IlyaGusev/gazeta', 'd0rj/gsm8k-ru', 'bragovo/dsum_ru', 'CarlBrendt/Summ_Dialog_News']",359.0M,1369.62,2024-07-05,132584,ru,1024
+sentence-transformers/nli-mpnet-base-v2,mpnet,sentence-similarity,[],109.5M,417.68,2022-03-02,127306,,768
+AnnaWegmann/Style-Embedding,roberta,sentence-similarity,['AnnaWegmann/StyleEmbeddingData'],124.7M (Est),475.57,2022-05-11,120025,,768
+shibing624/text2vec-base-multilingual,bert,sentence-similarity,['shibing624/nli-zh-all'],117.7M,448.84,2023-06-22,117783,"zh, en, de, fr, it, nl, pt, pl, ru",384
+ibm-granite/granite-embedding-30m-sparse,roberta,feature-extraction,[],30.3M,57.89,2025-02-17,113224,en,384
+Snowflake/snowflake-arctic-embed-m-v1.5,bert,sentence-similarity,[],108.9M,415.41,2024-07-03,111734,,768
+avsolatorio/GIST-Embedding-v0,bert,sentence-similarity,[],109.5M,417.66,2024-01-31,109921,en,768
+jinaai/jina-embeddings-v2-base-de,bert,feature-extraction,[],160.8M,306.75,2024-01-12,107478,"de, en",768
+sentence-transformers/msmarco-distilbert-base-v3,distilbert,sentence-similarity,[],66.4M,253.16,2022-03-02,104860,,768
+jhgan/ko-sbert-nli,bert,sentence-similarity,[],110.6M (Est),422.05,2022-03-02,101391,,768
+ibm-granite/granite-embedding-30m-english,roberta,sentence-similarity,[],30.3M,57.79,2024-12-04,101173,en,384
+hiieu/halong_embedding,xlm-roberta,sentence-similarity,[],278.0M,1060.67,2024-07-06,98443,"vi, en",768
+moka-ai/m3e-base,bert,,[],102.3M,390.15,2023-06-06,98403,"zh, en",768
+mlsa-iai-msu-lab/sci-rus-tiny,roberta,sentence-similarity,[],23.4M,89.12,2023-12-17,96077,"ru, en",312
+sentence-transformers-testing/stsb-bert-tiny-safetensors,bert,sentence-similarity,[],4.4M,16.73,2023-11-06,95408,,128
+pritamdeka/S-PubMedBert-MS-MARCO,bert,sentence-similarity,[],109.5M (Est),417.72,2022-03-02,95279,,768
+sentence-transformers/multi-qa-MiniLM-L6-dot-v1,bert,sentence-similarity,[],22.7M,86.66,2022-03-02,88377,en,384
+Snowflake/snowflake-arctic-embed-m-long,nomic_bert,sentence-similarity,[],136.7M,521.6,2024-04-12,85994,,768
+sentence-transformers/stsb-roberta-large,roberta,sentence-similarity,[],355.4M,1355.64,2022-03-02,85390,,1024
+embaas/sentence-transformers-e5-large-v2,bert,sentence-similarity,[],335.2M (Est),1278.59,2023-05-29,83735,,1024
+sentence-transformers/clip-ViT-B-32-multilingual-v1,distilbert,sentence-similarity,[],134.7M,515.48,2022-03-02,82256,multilingual,512
+dariolopez/bge-m3-es-legal-tmp-6,xlm-roberta,sentence-similarity,[],567.8M,2165.86,2024-07-12,79702,es,1024
+BAAI/bge-base-zh-v1.5,bert,feature-extraction,[],102.3M (Est),390.19,2023-09-12,73999,zh,768
+krlvi/sentence-msmarco-bert-base-dot-v5-nlpl-code_search_net,bert,sentence-similarity,[],109.5M (Est),417.71,2022-11-17,73185,,768
+sentence-transformers/paraphrase-MiniLM-L12-v2,bert,sentence-similarity,[],33.4M,127.28,2022-03-02,71780,,384
+jhgan/ko-sbert-sts,bert,sentence-similarity,[],110.6M (Est),422.05,2022-03-02,71677,,768
+hiiamsid/sentence_similarity_spanish_es,bert,sentence-similarity,[],109.9M,419.07,2022-03-02,70612,es,768
+sentence-transformers/bert-large-nli-max-tokens,bert,sentence-similarity,[],335.1M,1278.51,2022-03-02,69365,,1024
+jinaai/jina-embeddings-v2-base-code,bert,feature-extraction,['allenai/c4'],160.9M,306.86,2023-11-17,69211,en,768
+nomic-ai/nomic-embed-code,qwen2,sentence-similarity,"['nomic-ai/cornstack-python-v1', 'nomic-ai/cornstack-javascript-v1', 'nomic-ai/cornstack-java-v1', 'nomic-ai/cornstack-go-v1', 'nomic-ai/cornstack-php-v1', 'nomic-ai/cornstack-ruby-v1']",7.07B,26972.31,2025-03-24,64999,,3584
+sentence-transformers/multi-qa-distilbert-dot-v1,distilbert,sentence-similarity,[],66.4M,253.16,2022-03-02,64082,en,768
+Salesforce/SFR-Embedding-Mistral,mistral,feature-extraction,[],7.11B,13602.59,2024-01-24,61292,en,4096
+moka-ai/m3e-large,bert,,[],325.6M (Est),1241.9,2023-06-21,59304,"zh, en",1024
+thenlper/gte-large-zh,bert,sentence-similarity,[],325.5M,620.93,2023-11-07,59005,en,1024
+keepitreal/vietnamese-sbert,roberta,sentence-similarity,[],135.0M (Est),515.05,2022-03-02,58327,,768
+Snowflake/snowflake-arctic-embed-l,bert,sentence-similarity,[],334.1M,1274.5,2024-04-12,56523,,1024
+sdadas/mmlw-roberta-base,roberta,sentence-similarity,[],124.4M,474.73,2023-11-17,54792,pl,768
+AITeamVN/Vietnamese_Embedding,xlm-roberta,sentence-similarity,[],567.8M,2165.86,2025-03-17,54408,vi,1024
+TaylorAI/gte-tiny,bert,sentence-similarity,[],22.7M,43.35,2023-10-05,52889,,384
+sentence-transformers/distilbert-base-nli-stsb-mean-tokens,distilbert,sentence-similarity,[],66.4M,253.16,2022-03-02,52546,,768
+sentence-transformers/msmarco-MiniLM-L6-v3,bert,sentence-similarity,[],22.7M,86.66,2022-03-02,50951,,384
+avsolatorio/GIST-all-MiniLM-L6-v2,bert,sentence-similarity,[],22.7M,86.65,2024-02-03,50650,en,384
+kuelumbus/polyBERT,deberta-v2,sentence-similarity,[],25.2M (Est),96.17,2022-09-15,50588,,600
+sentence-transformers/msmarco-distilbert-cos-v5,distilbert,sentence-similarity,[],66.4M,253.16,2022-03-02,50264,en,768
+datasocietyco/bge-base-en-v1.5-course-recommender-v5,bert,sentence-similarity,[],109.5M,417.66,2025-01-09,49662,,768
+pritamdeka/BioBERT-mnli-snli-scinli-scitail-mednli-stsb,bert,sentence-similarity,[],108.3M (Est),413.25,2022-11-03,48979,,768
+upskyy/bge-m3-korean,xlm-roberta,sentence-similarity,[],567.8M,2165.86,2024-08-09,47710,"af, ar, az, be, bg, bn, ca, ceb, cs, cy, da, de, el, en, es, et, eu, fa, fi, fr, gl, gu, he, hi, hr, ht, hu, hy, id, is, it, ja, jv, ka, kk, km, kn, ko, ky, lo, lt, lv, mk, ml, mn, mr, ms, my, ne, nl, no, pa, pl, pt, qu, ro, ru, si, sk, sl, so, sq, sr, sv, sw, ta, te, th, tl, tr, uk, ur, vi, yo, zh",1024
+OrcaDB/distilbert-base-uncased,distilbert,sentence-similarity,[],66.4M,253.16,2025-11-04,46248,,768
+lier007/xiaobu-embedding-v2,bert,,[],325.5M,1248.82,2024-06-30,46034,,1792
+abhinand/MedEmbed-base-v0.1,bert,,"['MedicalQARetrieval', 'NFCorpus', 'PublicHealthQA', 'TRECCOVID', 'ArguAna']",109.5M,417.66,2024-10-20,44261,en,768
+jhgan/ko-sbert-multitask,bert,sentence-similarity,[],110.6M (Est),422.05,2022-03-02,43793,,768
+minishlab/potion-base-2M,model2vec,,[],1.9M,7.21,2024-10-29,42851,,64
+sentence-transformers/stsb-roberta-base-v2,roberta,sentence-similarity,[],124.6M,475.51,2022-03-02,42470,,768
+sdadas/mmlw-roberta-large,roberta,sentence-similarity,[],435.0M,1659.29,2023-11-17,41840,pl,1024
+huyydangg/DEk21_hcmute_embedding,roberta,sentence-similarity,[],135.0M,515.0,2025-01-25,40361,vi,768
+llamaindex/vdr-2b-multi-v1,qwen2_vl,image-to-text,['llamaindex/vdr-multilingual-train'],2.21B,4213.38,2025-01-08,40187,"en, it, fr, de, es",1536
+dangvantuan/french-document-embedding,Bilingual,sentence-similarity,[],305.4M,1164.9,2024-08-16,39720,"fr, en",768
+naufalihsan/indonesian-sbert-large,bert,sentence-similarity,[],335.2M (Est),1278.59,2023-10-14,39574,,1024
+michaelfeil/bge-small-en-v1.5,bert,feature-extraction,[],33.4M,127.28,2024-03-12,38547,en,384
+dangvantuan/sentence-camembert-base,camembert,sentence-similarity,['stsb_multi_mt'],110.6M,422.01,2022-03-11,37898,fr,768
+sentence-transformers/paraphrase-distilroberta-base-v1,roberta,sentence-similarity,[],82.1M,313.27,2022-03-02,37244,,768
+sentence-transformers/msmarco-distilbert-dot-v5,distilbert,sentence-similarity,[],66.4M,253.16,2022-03-02,37041,en,768
+abdur197/fine-tuned-column-mapper,bert,sentence-similarity,[],22.7M,86.65,2025-08-25,35427,,384
+ibm-granite/granite-embedding-125m-english,roberta,sentence-similarity,[],124.6M,237.76,2024-12-04,35212,en,768
+deutsche-telekom/gbert-large-paraphrase-euclidean,bert,sentence-similarity,['deutsche-telekom/ger-backtrans-paraphrase'],335.8M (Est),1280.86,2023-01-13,34576,de,1024
+l3cube-pune/marathi-sentence-similarity-sbert,bert,sentence-similarity,[],237.6M (Est),906.27,2022-11-05,34407,mr,768
+davanstrien/headline-similarity,bert,sentence-similarity,['dell-research-harvard/headlines-semantic-similarity'],110.6M (Est),422.04,2023-10-10,34380,en,768
+sentence-transformers/sentence-t5-base,t5,sentence-similarity,[],109.6M,211.36,2022-03-02,33819,en,768
+akhooli/Arabic-SBERT-100K,bert,sentence-similarity,['akhooli/arabic-triplets-1m-curated-sims-len'],135.2M,515.74,2024-07-26,32625,ar,768
+abhinand/MedEmbed-small-v0.1,bert,,"['MedicalQARetrieval', 'NFCorpus', 'PublicHealthQA', 'TRECCOVID', 'ArguAna']",33.4M,127.28,2024-10-20,32565,en,384
+BAAI/bge-m3-unsupervised,xlm-roberta,sentence-similarity,[],567.8M,2165.86,2024-01-28,32034,,1024
+avemio/German-RAG-UAE-LARGE-V1-TRIPLES-MERGED-HESSIAN-AI,bert,sentence-similarity,['avemio/German-RAG-EMBEDDING-TRIPLES-HESSIAN-AI'],335.1M,1278.51,2024-11-11,31340,"de, en",1024
+NetherlandsForensicInstitute/robbert-2022-dutch-sentence-transformers,roberta,sentence-similarity,"['NetherlandsForensicInstitute/AllNLI-translated-nl', 'NetherlandsForensicInstitute/altlex-translated-nl', 'NetherlandsForensicInstitute/coco-captions-translated-nl', 'NetherlandsForensicInstitute/flickr30k-captions-translated-nl', 'NetherlandsForensicInstitute/msmarco-translated-nl', 'NetherlandsForensicInstitute/quora-duplicates-translated-nl', 'NetherlandsForensicInstitute/sentence-compression-translated-nl', 'NetherlandsForensicInstitute/simplewiki-translated-nl', 'NetherlandsForensicInstitute/stackexchange-duplicate-questions-translated-nl', 'NetherlandsForensicInstitute/wiki-atomic-edits-translated-nl']",118.9M,453.56,2023-07-20,31315,nl,768
+shibing624/text2vec-base-chinese-paraphrase,ernie,sentence-similarity,['shibing624/nli-zh-all'],117.9M,449.96,2023-06-19,31285,zh,768
+FremyCompany/BioLORD-2023,mpnet,sentence-similarity,"['FremyCompany/BioLORD-Dataset', 'FremyCompany/AGCT-Dataset']",109.5M,417.68,2023-11-27,30565,en,768
+ibm-granite/granite-embedding-278m-multilingual,xlm-roberta,sentence-similarity,[],278.0M,530.35,2024-12-04,30416,"en, ar, cs, de, es, fr, it, ja, ko, nl, pt, zh",768
+dguzh/geo-all-MiniLM-L6-v2,bert,sentence-similarity,[],22.7M,86.65,2024-04-26,30206,,384
+sentence-transformers/sentence-t5-xl,t5,sentence-similarity,[],1.24B,2369.87,2022-03-02,30095,en,768
+jinaai/jina-embeddings-v2-small-en,bert,feature-extraction,['jinaai/negation-dataset'],32.7M,62.36,2023-09-27,29539,en,512
+Shashwat13333/bge-base-en-v1.5_v4,bert,sentence-similarity,[],109.5M,417.66,2025-02-19,29165,en,768
+sonoisa/sentence-bert-base-ja-mean-tokens,Unknown,feature-extraction,[],110.6M,421.99,2022-03-02,29042,ja,768
+sentence-transformers/allenai-specter,bert,sentence-similarity,[],109.9M,419.41,2022-03-02,27849,en,768
+bkai-foundation-models/vietnamese-bi-encoder,roberta,sentence-similarity,[],135.0M,515.0,2023-09-09,24141,vi,768
+abhinand/MedEmbed-large-v0.1,bert,,"['MedicalQARetrieval', 'NFCorpus', 'PublicHealthQA', 'TRECCOVID', 'ArguAna']",335.1M,1278.51,2024-10-20,23744,en,1024
+MoralHazard/NSFW-GIST-small,bert,sentence-similarity,[],33.4M,127.3,2025-01-27,23506,,384
+jinaai/jina-code-embeddings-0.5b,qwen2,feature-extraction,[],494.0M,942.32,2025-08-19,23419,,896
+optimum-intel-internal-testing/stsb-bert-tiny-safetensors,bert,sentence-similarity,[],4.4M,16.73,2025-10-21,23199,,128
+ai-sage/Giga-Embeddings-instruct,gigarembed,feature-extraction,[],3.45B,13159.33,2024-12-11,22894,"ru, en",2048
+dragonkue/snowflake-arctic-embed-l-v2.0-ko,xlm-roberta,sentence-similarity,[],567.8M,2165.86,2025-03-07,22550,"ko, en",1024
+aari1995/German_Semantic_STS_V2,bert,sentence-similarity,['stsb_multi_mt'],335.7M,1280.78,2022-11-17,22473,de,1024
+KBLab/sentence-bert-swedish-cased,bert,sentence-similarity,[],124.7M,475.68,2022-03-02,21683,sv,768
+emrecan/bert-base-turkish-cased-mean-nli-stsb-tr,bert,sentence-similarity,"['nli_tr', 'emrecan/stsb-mt-turkish']",110.6M (Est),422.05,2022-03-02,21509,tr,768
+tencent/KaLM-Embedding-Gemma3-12B-2511,gemma3_text,sentence-similarity,['KaLM-Embedding/KaLM-embedding-finetuning-data'],11.77B,22442.0,2025-11-04,21190,,3840
+nickprock/sentence-bert-base-italian-xxl-uncased,bert,sentence-similarity,['stsb_multi_mt'],110.7M,422.3,2023-03-21,20295,it,768
+FremyCompany/BioLORD-2023-M,xlm-roberta,sentence-similarity,"['FremyCompany/BioLORD-Dataset', 'FremyCompany/AGCT-Dataset']",278.0M,1060.68,2023-11-27,20233,"en, es, fr, de, nl, da, sv",768
+pritamdeka/S-BioBert-snli-multinli-stsb,bert,sentence-similarity,[],108.3M (Est),413.25,2022-03-02,19472,,768
+llmrails/ember-v1,bert,feature-extraction,[],335.1M,1278.51,2023-10-10,17996,en,1024
+mixedbread-ai/mxbai-embed-xsmall-v1,bert,feature-extraction,[],24.1M,45.96,2024-09-13,17541,en,384
+Salesforce/SFR-Embedding-2_R,mistral,feature-extraction,[],7.11B,13562.54,2024-06-14,16940,en,4096
+hkunlp/instructor-base,t5,sentence-similarity,[],110.2M (Est),420.48,2022-12-20,16909,en,768
+sentence-transformers/nli-distilroberta-base-v2,roberta,sentence-similarity,[],82.1M,313.27,2022-03-02,16464,,768
+sentence-transformers/roberta-large-nli-stsb-mean-tokens,roberta,sentence-similarity,[],355.4M,1355.64,2022-03-02,16206,,1024
+katanemo/bge-large-en-v1.5,bert,feature-extraction,[],335.1M,1278.51,2024-10-08,15723,en,1024
+Salesforce/SFR-Embedding-Code-400M_R,new,feature-extraction,[],434.1M,828.08,2025-01-16,15422,,1024
+FremyCompany/BioLORD-2023-M-Dutch-InContext-v1,xlm-roberta,sentence-similarity,[],278.0M,1060.67,2024-06-23,15256,"nl, en",768
+Hiveurban/multilingual-e5-base,xlm-roberta,sentence-similarity,[],278.0M,1060.68,2025-06-25,14891,"multilingual, af, am, ar, as, az, be, bg, bn, br, bs, ca, cs, cy, da, de, el, en, eo, es, et, eu, fa, fi, fr, fy, ga, gd, gl, gu, ha, he, hi, hr, hu, hy, id, is, it, ja, jv, ka, kk, km, kn, ko, ku, ky, la, lo, lt, lv, mg, mk, ml, mn, mr, ms, my, ne, nl, no, om, or, pa, pl, ps, pt, ro, ru, sa, sd, si, sk, sl, so, sq, sr, su, sv, sw, ta, te, th, tl, tr, ug, uk, ur, uz, vi, xh, yi, zh",768
+sergeyzh/rubert-mini-frida,bert,sentence-similarity,"['IlyaGusev/gazeta', 'zloelias/lenta-ru', 'HuggingFaceFW/fineweb-2', 'HuggingFaceFW/fineweb']",32.3M,123.08,2025-03-02,14816,"ru, en",312
+s2593817/sft-sql-embedding,mpnet,sentence-similarity,[],109.5M,417.68,2024-08-12,14749,,768
+sentence-transformers/embeddinggemma-300m-medical,gemma3_text,sentence-similarity,['tomaarsen/miriad-4.4M-split'],302.9M,1173.36,2025-09-02,14144,en,768
+dwulff/mpnet-personality,mpnet,sentence-similarity,[],109.5M,417.68,2024-04-08,13990,,768
+minishlab/potion-retrieval-32M,model2vec,,[],32.3M,123.22,2025-01-23,13986,,512
+sentence-transformers/gtr-t5-large,t5,sentence-similarity,[],334.9M,641.87,2022-03-02,13945,en,768
+dariolopez/roberta-base-bne-finetuned-msmarco-qa-es,roberta,sentence-similarity,['dariolopez/ms-marco-es-500k'],124.7M (Est),475.54,2023-05-02,13886,es,768
+sentence-transformers/sentence-t5-large,t5,sentence-similarity,[],334.9M,641.87,2022-03-02,13375,en,768
+embaas/sentence-transformers-multilingual-e5-large,xlm-roberta,sentence-similarity,[],559.9M (Est),2135.93,2023-08-01,13055,,1024
+FinLang/finance-embeddings-investopedia,bert,sentence-similarity,[],109.5M,417.66,2024-04-22,13035,,768
+HIT-TMG/KaLM-embedding-multilingual-mini-v1,qwen2,sentence-similarity,[],494.0M,1884.61,2024-08-27,12796,,896
+ssmits/Qwen2-7B-Instruct-embed-base,qwen2,text-classification,[],7.07B,13486.17,2024-06-07,12760,en,3584
+jinaai/jina-embeddings-v2-base-es,bert,feature-extraction,[],160.9M,306.82,2024-01-24,12416,"es, en",768
+optimum-intel-internal-testing/bge-small-en-v1.5,bert,feature-extraction,[],33.4M,127.28,2025-10-21,12391,en,384
+dell-research-harvard/lt-wikidata-comp-en,mpnet,sentence-similarity,[],109.5M,417.68,2023-08-11,12272,en,768
+infly/inf-retriever-v1-1.5b,qwen2,sentence-similarity,[],1.54B,2943.59,2025-02-08,11963,"en, zh",1536
+l3cube-pune/indic-sentence-similarity-sbert,bert,sentence-similarity,[],237.6M (Est),906.27,2023-03-04,11368,"multilingual, en, hi, mr, kn, ta, te, ml, gu, or, pa, bn",768
+sentence-transformers/bert-base-nli-stsb-mean-tokens,bert,sentence-similarity,[],109.5M,417.67,2022-03-02,11268,,768
+billatsectorflow/stella_en_400M_v5,new,sentence-similarity,[],435.2M,1780.26,2025-01-22,11197,,1024
+dragonkue/multilingual-e5-small-ko,bert,sentence-similarity,[],117.7M,448.83,2025-05-11,11118,"ko, en",384
+deutsche-telekom/gbert-large-paraphrase-cosine,bert,sentence-similarity,['deutsche-telekom/ger-backtrans-paraphrase'],335.8M (Est),1280.86,2023-01-13,10734,de,1024
+deepvk/USER-base,deberta,sentence-similarity,"['deepvk/ru-HNP', 'deepvk/ru-WANLI', 'Shitao/bge-m3-data', 'RussianNLP/russian_super_glue', 'reciTAL/mlsum', 'Helsinki-NLP/opus-100', 'Helsinki-NLP/bible_para', 'd0rj/rudetoxifier_data_detox', 's-nlp/ru_paradetox', 'Milana/russian_keywords', 'IlyaGusev/gazeta', 'd0rj/gsm8k-ru', 'bragovo/dsum_ru', 'CarlBrendt/Summ_Dialog_News']",124.0M,473.21,2024-06-10,10693,ru,768
+sentence-transformers/stsb-mpnet-base-v2,mpnet,sentence-similarity,[],109.5M,417.68,2022-03-02,10588,,768
+FremyCompany/BioLORD-2023-C,mpnet,sentence-similarity,"['FremyCompany/BioLORD-Dataset', 'FremyCompany/AGCT-Dataset']",109.5M,417.68,2024-02-12,10362,en,768
+sergeyzh/BERTA,bert,sentence-similarity,"['IlyaGusev/gazeta', 'zloelias/lenta-ru', 'HuggingFaceFW/fineweb-2', 'HuggingFaceFW/fineweb']",128.3M,489.62,2025-03-10,10175,"ru, en",768
+bowphs/SPhilBerta,roberta,sentence-similarity,[],135.2M,515.75,2023-08-24,9677,"multilingual, grc, en, la",768
+upskyy/e5-large-korean,xlm-roberta,sentence-similarity,[],559.9M,2135.86,2024-08-09,9496,"multilingual, af, am, ar, as, az, be, bg, bn, br, bs, ca, cs, cy, da, de, el, en, eo, es, et, eu, fa, fi, fr, fy, ga, gd, gl, gu, ha, he, hi, hr, hu, hy, id, is, it, ja, jv, ka, kk, km, kn, ko, ku, ky, la, lo, lt, lv, mg, mk, ml, mn, mr, ms, my, ne, nl, no, om, or, pa, pl, ps, pt, ro, ru, sa, sd, si, sk, sl, so, sq, sr, su, sv, sw, ta, te, th, tl, tr, ug, uk, ur, uz, vi, xh, yi, zh",1024
+sentence-transformers/msmarco-MiniLM-L6-cos-v5,bert,sentence-similarity,[],22.7M,86.66,2022-03-02,9344,en,384
+BAAI/bge-code-v1,qwen2,sentence-similarity,[],1.54B,5887.26,2025-05-15,8844,"zh, en",1536
+beademiguelperez/sentence-transformers-multilingual-e5-small,bert,sentence-similarity,[],117.7M,448.83,2024-03-25,8623,"multilingual, af, am, ar, as, az, be, bg, bn, br, bs, ca, cs, cy, da, de, el, en, eo, es, et, eu, fa, fi, fr, fy, ga, gd, gl, gu, ha, he, hi, hr, hu, hy, id, is, it, ja, jv, ka, kk, km, kn, ko, ku, ky, la, lo, lt, lv, mg, mk, ml, mn, mr, ms, my, ne, nl, no, om, or, pa, pl, ps, pt, ro, ru, sa, sd, si, sk, sl, so, sq, sr, su, sv, sw, ta, te, th, tl, tr, ug, uk, ur, uz, vi, xh, yi, zh",384
+sentence-transformers-testing/stsb-bert-tiny-openvino,bert,sentence-similarity,[],4.4M,16.73,2024-09-26,8541,,128
+AI-Growth-Lab/PatentSBERTa,mpnet,sentence-similarity,[],109.5M (Est),417.73,2022-03-02,8491,,768
+PORTULAN/serafim-335m-portuguese-pt-sentence-encoder-ir,bert,sentence-similarity,[],334.4M,1275.66,2024-07-04,8430,pt,1024
+sentence-transformers/paraphrase-distilroberta-base-v2,roberta,sentence-similarity,[],82.1M,313.27,2022-03-02,8370,,768
+arkohut/jina-embeddings-v2-base-en,bert,feature-extraction,['allenai/c4'],137.4M,262.03,2024-11-19,8363,en,768
+mhaseeb1604/bge-m3-law,xlm-roberta,sentence-similarity,[],567.8M,2165.86,2024-06-07,8293,"en, ar",1024
+sentence-transformers/xlm-r-bert-base-nli-stsb-mean-tokens,xlm-roberta,sentence-similarity,[],278.0M,1060.68,2022-03-02,8216,,768
+navteca/ms-marco-MiniLM-L-6-v2,bert,text-classification,[],22.7M (Est),86.69,2022-03-16,8180,en,384
+sentence-transformers/roberta-base-nli-stsb-mean-tokens,roberta,sentence-similarity,[],124.6M,475.51,2022-03-02,8160,,768
+Linq-AI-Research/Linq-Embed-Mistral,mistral,feature-extraction,[],7.11B,13562.54,2024-05-29,7960,en,4096
+NbAiLab/nb-sbert-base,bert,sentence-similarity,['NbAiLab/mnli-norwegian'],177.9M,678.48,2022-11-08,7943,no,768
+flax-sentence-embeddings/st-codesearch-distilroberta-base,roberta,sentence-similarity,['code_search_net'],82.1M (Est),313.3,2022-03-02,7932,,768
+sangmini/msmarco-cotmae-MiniLM-L12_en-ko-ja,bert,sentence-similarity,[],118.3M (Est),451.14,2023-03-12,7898,,1536
+minishlab/M2V_base_output,model2vec,,[],7.6M,57.67,2024-09-19,7597,en,256
+tomaarsen/mpnet-base-nli-matryoshka,mpnet,sentence-similarity,[],109.5M,417.68,2024-02-19,7409,,768
+Vsevolod/company-names-similarity-sentence-transformer,bert,sentence-similarity,[],22.7M (Est),86.68,2022-10-24,7263,,384
+malteos/scincl,bert,feature-extraction,"['SciDocs', 's2orc']",109.9M,419.33,2022-03-02,7216,en,768
+minishlab/potion-base-4M,model2vec,,[],3.8M,14.42,2024-10-29,7212,,128
+infgrad/stella-base-en-v2,bert,feature-extraction,[],54.8M (Est),208.89,2023-10-19,7144,en,768
+TechWolf/JobBERT-v3,xlm-roberta,feature-extraction,[],278.0M,1066.68,2025-06-26,7018,"en, es, de, zh, mul, multilingual",1024
+imvladikon/sentence-transformers-alephbert,bert,sentence-similarity,[],126.0M (Est),480.63,2023-04-04,6957,he,768
+sentence-transformers/facebook-dpr-ctx_encoder-single-nq-base,bert,sentence-similarity,[],109.5M,417.67,2022-03-02,6888,,768
+jaimevera1107/all-MiniLM-L6-v2-similarity-es,bert,sentence-similarity,['jaimevera1107/similarity-sentences-spanish'],22.7M (Est),86.68,2023-07-21,6778,es,384
+lealdaniel/comp-embedding-matching,mpnet,sentence-similarity,[],109.5M,417.68,2024-11-18,6539,,768
+sentence-transformers/xlm-r-distilroberta-base-paraphrase-v1,xlm-roberta,sentence-similarity,[],278.0M,1060.68,2022-03-02,6524,,768
+krutrim-ai-labs/Vyakyarth,xlm-roberta,,[],278.0M,1060.67,2025-02-02,6466,,768
+bespin-global/klue-sroberta-base-continue-learning-by-mnr,roberta,sentence-similarity,['klue'],110.6M,422.0,2022-04-04,6452,ko,768
+zeroentropy/zerank-1-small,qwen3,text-ranking,[],1.72B,3281.77,2025-06-30,6276,en,2048
+Lajavaness/bilingual-embedding-small,bilingual,sentence-similarity,[],117.7M,448.83,2024-07-17,6208,"fr, en",384
+Lajavaness/sentence-camembert-large,camembert,sentence-similarity,['stsb_multi_mt'],336.7M,1284.3,2023-10-25,6027,fr,1024
+sergeyzh/rubert-mini-sts,bert,sentence-similarity,"['IlyaGusev/gazeta', 'zloelias/lenta-ru']",32.4M,123.78,2024-03-30,5826,ru,312
+PORTULAN/serafim-100m-portuguese-pt-sentence-encoder-ir,bert,sentence-similarity,[],108.9M,415.53,2024-07-04,5798,,768
+valurank/MiniLM-L6-Keyword-Extraction,bert,sentence-similarity,[],22.7M (Est),86.68,2022-05-20,5787,en,384
+shihab17/bangla-sentence-transformer,xlm-roberta,sentence-similarity,[],278.0M,1060.68,2023-05-18,5492,"bn, en",768
+sentence-transformers/distilbert-multilingual-nli-stsb-quora-ranking,distilbert,sentence-similarity,[],134.7M,513.98,2022-03-02,5439,,768
+sentence-transformers/all-mpnet-base-v1,mpnet,sentence-similarity,[],109.5M,417.68,2022-03-02,5274,en,768
+dariolopez/roberta-base-bne-finetuned-msmarco-qa-es-mnrl-mn,roberta,sentence-similarity,['IIC/ms_marco_es'],124.7M (Est),475.54,2023-05-03,5265,es,768
+Omartificial-Intelligence-Space/GATE-AraBert-v1,bert,feature-extraction,"['Omartificial-Intelligence-Space/Arabic-stsb', 'Omartificial-Intelligence-Space/Arabic-NLi-Pair-Class']",135.2M,515.74,2024-08-03,5265,ar,768
+sentence-transformers/use-cmlm-multilingual,bert,sentence-similarity,[],472.0M,1800.65,2022-04-13,5136,,768
+lealdaniel/comp-level-embeddings,bert,sentence-similarity,[],33.4M,127.28,2025-07-17,5106,,384
+jinaai/jina-embedding-b-en-v1,t5,sentence-similarity,['jinaai/negation-dataset'],109.6M (Est),418.24,2023-07-07,5101,en,768
+unsloth/embeddinggemma-300m,gemma3_text,sentence-similarity,[],302.9M,1173.36,2025-09-04,5068,,768
+sentence-transformers/paraphrase-TinyBERT-L6-v2,bert,sentence-similarity,[],67.0M,255.43,2022-03-02,5051,,768
+optimum-intel-internal-testing/all-MiniLM-L6-v2,bert,sentence-similarity,"['s2orc', 'flax-sentence-embeddings/stackexchange_xml', 'ms_marco', 'gooaq', 'yahoo_answers_topics', 'code_search_net', 'search_qa', 'eli5', 'snli', 'multi_nli', 'wikihow', 'natural_questions', 'trivia_qa', 'embedding-data/sentence-compression', 'embedding-data/flickr30k-captions', 'embedding-data/altlex', 'embedding-data/simple-wiki', 'embedding-data/QQP', 'embedding-data/SPECTER', 'embedding-data/PAQ_pairs', 'embedding-data/WikiAnswers']",22.7M,86.66,2025-10-21,4763,en,384
+optimum-intel-internal-testing/all-mpnet-base-v2,mpnet,sentence-similarity,"['s2orc', 'flax-sentence-embeddings/stackexchange_xml', 'ms_marco', 'gooaq', 'yahoo_answers_topics', 'code_search_net', 'search_qa', 'eli5', 'snli', 'multi_nli', 'wikihow', 'natural_questions', 'trivia_qa', 'embedding-data/sentence-compression', 'embedding-data/flickr30k-captions', 'embedding-data/altlex', 'embedding-data/simple-wiki', 'embedding-data/QQP', 'embedding-data/SPECTER', 'embedding-data/PAQ_pairs', 'embedding-data/WikiAnswers']",109.5M,417.68,2025-10-21,4746,en,768
+Mihaiii/Venusaur,bert,sentence-similarity,['Mihaiii/qa-assistant'],15.6M,59.57,2024-04-29,4737,,384
+maidalun1020/bce-embedding-base_v1,xlm-roberta,feature-extraction,[],278.1M (Est),1060.71,2023-12-29,4707,"en, zh",768
+MongoDB/mdbr-leaf-mt,bert,feature-extraction,[],22.6M,87.59,2025-08-12,4658,en,1024
+Hiveurban/multilingual-e5-large-pooled,xlm-roberta,feature-extraction,[],559.9M,2135.86,2024-09-24,4415,"multilingual, af, am, ar, as, az, be, bg, bn, br, bs, ca, cs, cy, da, de, el, en, eo, es, et, eu, fa, fi, fr, fy, ga, gd, gl, gu, ha, he, hi, hr, hu, hy, id, is, it, ja, jv, ka, kk, km, kn, ko, ku, ky, la, lo, lt, lv, mg, mk, ml, mn, mr, ms, my, ne, nl, no, om, or, pa, pl, ps, pt, ro, ru, sa, sd, si, sk, sl, so, sq, sr, su, sv, sw, ta, te, th, tl, tr, ug, uk, ur, uz, vi, xh, yi, zh",1024
+manu/bge-fr-en,xlm-roberta,sentence-similarity,[],567.8M,2165.86,2024-04-11,4352,,1024
+infgrad/stella-large-zh-v2,bert,sentence-similarity,[],163.1M (Est),622.02,2023-10-13,4339,,1024
+mpi-inno-comp/paecter,bert,sentence-similarity,['mpi-inno-comp/paecter_dataset'],344.7M,1314.98,2024-02-29,4284,en,1024
+OrcaDB/gte-small,bert,sentence-similarity,[],33.4M,127.28,2025-06-13,4252,,384
+DMetaSoul/sbert-chinese-general-v1,bert,sentence-similarity,[],102.3M (Est),390.2,2022-03-25,4174,zh,768
+AITeamVN/Vietnamese_Embedding_v2,xlm-roberta,sentence-similarity,[],567.8M,2165.86,2025-04-30,4116,vi,1024
+OpenVoiceOS/ovos-model2vec-intents-LaBSE,Unknown,,['Jarbas/ovos_intents_train'],128.3M,489.31,2025-05-08,4067,"en, de, it, pt, da, ca, gl, fr, es, nl, eu",256
+somosnlp-hackathon-2022/paraphrase-spanish-distilroberta,roberta,sentence-similarity,['hackathon-pln-es/parallel-sentences'],124.7M (Est),475.57,2022-03-30,4063,es,768
+Omartificial-Intelligence-Space/Arabic-Triplet-Matryoshka-V2,bert,feature-extraction,['akhooli/arabic-triplets-1m-curated-sims-len'],135.2M,515.74,2024-07-28,4047,ar,768
+OrcaDB/clip-ViT-L-14,clip,sentence-similarity,[],427.6M,1631.3,2024-11-08,3994,,768
+nickmuchi/setfit-finetuned-financial-text-classification,mpnet,sentence-similarity,[],109.5M (Est),417.72,2022-10-23,3957,,768
+sentence-transformers/msmarco-roberta-base-v2,roberta,sentence-similarity,[],124.6M,475.51,2022-03-02,3946,,768
+flax-sentence-embeddings/all_datasets_v3_mpnet-base,mpnet,sentence-similarity,[],109.5M (Est),417.72,2022-03-02,3909,en,768
+ipipan/silver-retriever-base-v1,bert,sentence-similarity,"['ipipan/polqa', 'ipipan/maupqa']",124.4M,474.74,2023-08-16,3874,pl,768
+woong0322/ko-legal-sbert-finetuned,bert,feature-extraction,[],110.6M,421.99,2025-06-21,3857,,768
+jinaai/jina-code-embeddings-1.5b,qwen2,feature-extraction,[],1.54B,2944.44,2025-08-26,3725,,1536
+sentence-transformers/xlm-r-100langs-bert-base-nli-stsb-mean-tokens,xlm-roberta,sentence-similarity,[],278.0M,1060.68,2022-03-02,3721,,768
+nickprock/sentence-bert-base-italian-uncased,bert,sentence-similarity,['stsb_multi_mt'],109.9M,419.37,2023-03-21,3714,it,768
+sergeyzh/rubert-tiny-turbo,bert,sentence-similarity,"['IlyaGusev/gazeta', 'zloelias/lenta-ru']",29.2M,111.37,2024-06-21,3623,ru,312
+dragonkue/multilingual-e5-small-ko-v2,bert,sentence-similarity,[],117.7M,448.83,2025-06-10,3430,"ko, en",384
+ValentinaKim/bge-base-automobile-matryoshka,bert,sentence-similarity,[],109.5M,417.66,2024-07-27,3414,en,768
+sdadas/st-polish-paraphrase-from-distilroberta,roberta,sentence-similarity,[],124.4M,474.74,2022-07-25,3358,pl,768
+sdadas/mmlw-retrieval-roberta-base,roberta,sentence-similarity,[],124.4M,237.38,2023-10-18,3342,pl,768
+annakotarba/sentence-similarity,bert,sentence-similarity,['private'],117.7M,448.83,2024-02-13,3232,,384
+lang-uk/ukr-paraphrase-multilingual-mpnet-base,xlm-roberta,sentence-similarity,[],278.1M (Est),1060.72,2024-03-23,3206,"multilingual, ar, bg, ca, cs, da, de, el, en, es, et, fa, fi, fr, gl, gu, he, hi, hr, hu, hy, id, it, ja, ka, ko, ku, lt, lv, mk, mn, mr, ms, my, nb, nl, pl, pt, ro, ru, sk, sl, sq, sr, sv, th, tr, uk, ur, vi",768
+sentence-transformers/all-MiniLM-L6-v1,bert,sentence-similarity,[],22.7M,86.66,2022-03-02,3194,en,384
+jegormeister/bert-base-dutch-cased-snli,bert,sentence-similarity,[],109.2M (Est),416.4,2022-03-02,3026,,768
+OrcaDB/cde-small-v1,Unknown,feature-extraction,[],281.1M,1072.5,2024-11-08,3021,,768
+OrcaDB/bge-base,bert,feature-extraction,[],109.5M,417.66,2025-04-25,3019,en,768
+sentence-transformers/bert-large-nli-stsb-mean-tokens,bert,sentence-similarity,[],335.1M,1278.51,2022-03-02,2826,,1024
+PORTULAN/serafim-100m-portuguese-pt-sentence-encoder,bert,sentence-similarity,[],108.9M,415.53,2024-07-04,2815,pt,768
+sentence-transformers/all-MiniLM-L12-v1,bert,sentence-similarity,[],33.4M,127.28,2022-03-02,2791,en,384
+avsolatorio/GIST-large-Embedding-v0,bert,sentence-similarity,[],335.1M,1278.51,2024-02-14,2791,en,1024
+IoannisKat1/all-MiniLM-L6-v2-legal-matryoshka,bert,sentence-similarity,[],22.7M,86.65,2025-07-13,2788,en,384
+kamalkraj/BioSimCSE-BioLinkBERT-BASE,bert,sentence-similarity,[],108.2M (Est),412.94,2022-12-05,2745,,768
+NeuML/pubmedbert-base-embeddings-matryoshka,bert,sentence-similarity,[],109.5M,417.66,2024-02-24,2712,en,768
+uer/sbert-base-chinese-nli,bert,sentence-similarity,[],102.3M (Est),390.2,2022-03-02,2701,zh,768
+amixh/sentence-embedding-model-InLegalBERT-2,bert,sentence-similarity,[],111.8M,426.43,2025-04-03,2688,,768
+sentence-transformers/facebook-dpr-ctx_encoder-multiset-base,bert,sentence-similarity,[],109.5M,417.67,2022-03-02,2681,,768
+sayed0am/arabic-english-bge-m3,xlm-roberta,sentence-similarity,[],362.2M,1381.6,2025-02-19,2663,"ar, en",1024
+google/embeddinggemma-300m-qat-q8_0-unquantized,Unknown,sentence-similarity,[],307.6M (Est),1173.36,2025-08-27,2659,,768
+uclanlp/keyphrase-mpnet-v1,mpnet,sentence-similarity,[],109.5M (Est),417.73,2023-05-08,2555,,768
+flax-sentence-embeddings/reddit_single-context_mpnet-base,mpnet,sentence-similarity,[],109.5M (Est),417.72,2022-03-02,2491,en,768
+ricardo-filho/bert-base-portuguese-cased-nli-assin-2,bert,sentence-similarity,[],108.9M (Est),415.59,2022-03-02,2485,,768
+Lajavaness/sentence-camembert-base,camembert,sentence-similarity,['stsb_multi_mt'],110.6M,422.01,2023-10-25,2482,fr,768
+tstadel/answer-classification-setfit-v2-binary,bert,text-classification,[],109.5M,417.66,2024-01-09,2478,,768
+raul-delarosa99/bge-small-en-v1.5-RIRAG_ObliQA,bert,sentence-similarity,[],33.4M,63.65,2024-10-26,2472,en,384
+mukaj/fin-mpnet-base,mpnet,sentence-similarity,[],109.5M,417.68,2024-01-17,2395,,768
+onyx-dot-app/information-content-model,mpnet,text-classification,[],109.5M,417.68,2025-03-04,2354,,768
+sentence-transformers/quora-distilbert-multilingual,distilbert,sentence-similarity,[],134.7M,513.98,2022-03-02,2318,,768
+firqaaa/indo-sentence-bert-base,bert,sentence-similarity,[],124.5M (Est),474.77,2022-09-19,2303,id,768
+sentence-transformers-testing/stsb-bert-tiny-onnx,bert,sentence-similarity,[],4.4M,16.73,2024-09-26,2275,,128
+jhgan/ko-sroberta-nli,roberta,sentence-similarity,[],110.6M (Est),422.06,2022-03-02,2272,ko,768
+PORTULAN/serafim-900m-portuguese-pt-sentence-encoder-ir,deberta-v2,sentence-similarity,[],884.6M,3374.5,2024-07-04,2236,pt,1536
+sentence-transformers/msmarco-distilbert-base-dot-prod-v3,distilbert,sentence-similarity,[],66.4M,255.41,2022-03-02,2134,,768
+it-just-works/stella_en_1.5B_v5_bf16,qwen2,sentence-similarity,[],1.54B,3123.71,2025-09-16,2117,,1024
+TaylorAI/bge-micro,bert,sentence-similarity,[],17.4M,33.17,2023-10-07,2037,,384
+flax-sentence-embeddings/all_datasets_v4_MiniLM-L6,bert,sentence-similarity,[],22.7M (Est),86.68,2022-03-02,2013,en,384
+PM-AI/bi-encoder_msmarco_bert-base_german,bert,sentence-similarity,['germandpr-beir'],109.9M,419.37,2022-11-23,1995,de,768
+whaleloops/phrase-bert,bert,sentence-similarity,[],109.5M (Est),417.72,2022-03-02,1988,,768
+zeroentropy/zerank-1,qwen3,text-ranking,[],4.02B,7672.29,2025-06-30,1988,en,2560
+swardiantara/MultiSource-full-crk1-m0.5-e5-b128-L6,bert,sentence-similarity,[],22.7M,86.65,2025-11-19,1955,,384
+thenlper/gte-base-zh,bert,sentence-similarity,[],102.3M,195.09,2023-11-08,1928,en,768
+sentence-transformers/msmarco-MiniLM-L12-v3,bert,sentence-similarity,[],33.4M,127.28,2022-03-02,1922,,384
+harsh-wk/long-seq-paraphrase-MiniLM-L6-v2,bert,sentence-similarity,[],22.7M,86.66,2024-12-27,1910,,384
+tgsc/sentence-transformer-ult5-pt-small,t5,sentence-similarity,[],51.0M,194.39,2023-04-13,1908,,512
+iampanda/zpoint_large_embedding_zh,bert,,[],325.5M,1248.82,2024-06-04,1875,zh,1792
+Fjoralb1/multilingual-e5-small-nli-matryoshka-128,bert,sentence-similarity,[],117.7M,448.83,2024-03-12,1869,,128
+math-similarity/Bert-MLM_arXiv-MP-class_zbMath,bert,sentence-similarity,[],109.5M (Est),417.71,2024-05-18,1837,,768
+swardiantara/MultiSource-full-crk0-m0.5-e5-b128-L6,bert,sentence-similarity,[],22.7M,86.65,2025-11-18,1816,,384
+sentence-transformers/gtr-t5-xl,t5,sentence-similarity,[],1.24B,2369.87,2022-03-02,1815,en,768
+Jarbas/ovos-model2vec-intents-distiluse-base-multilingual-cased-v2,Unknown,,"['Jarbas/ovos-llm-augmented-intents', 'Jarbas/ovos-weather-intents', 'Jarbas/music_queries_templates', 'Jarbas/OVOSGitLocalize-Intents', 'Jarbas/ovos_intent_examples', 'Jarbas/ovos-common-query-intents']",30.6M,116.65,2025-05-14,1757,"en, de, it, pt, da, ca, gl, fr, es, nl, eu",256
+TurkuNLP/sbert-cased-finnish-paraphrase,bert,sentence-similarity,[],124.5M,475.04,2022-03-02,1745,fi,768
+sentence-transformers/nli-roberta-base-v2,roberta,sentence-similarity,[],124.6M,475.51,2022-03-02,1679,,768
+SamilPwC-AXNode-GenAI/PwC-Embedding_expr,xlm-roberta,sentence-similarity,[],559.9M,2135.86,2025-08-12,1670,ko,1024
+swardiantara/MultiSource-full-cdk10-m0.5-e5-b128-L6,bert,sentence-similarity,[],22.7M,86.65,2025-11-20,1632,,384
+jinaai/jina-embedding-s-en-v1,t5,sentence-similarity,['jinaai/negation-dataset'],35.3M (Est),134.8,2023-07-06,1628,en,512
+swardiantara/MultiSource-full-crk10-m0.5-e5-b128-L6,bert,sentence-similarity,[],22.7M,86.65,2025-11-20,1624,,384
+swardiantara/MultiSource-full-crk3-m0.5-e5-b128-L6,bert,sentence-similarity,[],22.7M,86.65,2025-11-19,1620,,384
+swardiantara/MultiSource-full-crk5-m0.5-e5-b128-L6,bert,sentence-similarity,[],22.7M,86.65,2025-11-19,1618,,384
+swardiantara/MultiSource-full-cdk5-m0.5-e5-b128-L6,bert,sentence-similarity,[],22.7M,86.65,2025-11-19,1608,,384
+swardiantara/MultiSource-full-cdk3-m0.5-e5-b128-L6,bert,sentence-similarity,[],22.7M,86.65,2025-11-19,1601,,384
+swardiantara/MultiSource-full-cdk1-m0.5-e5-b128-L6,bert,sentence-similarity,[],22.7M,86.65,2025-11-19,1597,,384
+nategro/contradiction-psb,mpnet,sentence-similarity,[],109.5M (Est),417.72,2022-10-13,1594,,768
+shibing624/text2vec-bge-large-chinese,bert,sentence-similarity,[],325.5M,1241.81,2023-09-04,1582,zh,1024
+SergeyKarpenko1/multilingual-e5-small-legal-matryoshka_384,bert,sentence-similarity,[],117.7M,448.83,2025-06-24,1573,rus,384
+ozziek/all-MiniLM-L6-v2-lasttoken-false,bert,sentence-similarity,"['s2orc', 'flax-sentence-embeddings/stackexchange_xml', 'ms_marco', 'gooaq', 'yahoo_answers_topics', 'code_search_net', 'search_qa', 'eli5', 'snli', 'multi_nli', 'wikihow', 'natural_questions', 'trivia_qa', 'embedding-data/sentence-compression', 'embedding-data/flickr30k-captions', 'embedding-data/altlex', 'embedding-data/simple-wiki', 'embedding-data/QQP', 'embedding-data/SPECTER', 'embedding-data/PAQ_pairs', 'embedding-data/WikiAnswers']",22.7M,86.66,2025-10-24,1566,en,384
+moka-ai/m3e-small,bert,,[],24.0M (Est),91.4,2023-06-02,1536,zh,512
+pritamdeka/PubMedBERT-mnli-snli-scinli-scitail-mednli-stsb,bert,sentence-similarity,[],109.5M (Est),417.72,2022-11-03,1504,,768
+PORTULAN/serafim-900m-portuguese-pt-sentence-encoder,deberta-v2,sentence-similarity,[],884.6M,3374.5,2024-07-04,1474,pt,1536
+OrcaDB/e5-large,xlm-roberta,feature-extraction,[],559.9M,2135.86,2025-04-25,1473,"multilingual, af, am, ar, as, az, be, bg, bn, br, bs, ca, cs, cy, da, de, el, en, eo, es, et, eu, fa, fi, fr, fy, ga, gd, gl, gu, ha, he, hi, hr, hu, hy, id, is, it, ja, jv, ka, kk, km, kn, ko, ku, ky, la, lo, lt, lv, mg, mk, ml, mn, mr, ms, my, ne, nl, no, om, or, pa, pl, ps, pt, ro, ru, sa, sd, si, sk, sl, so, sq, sr, su, sv, sw, ta, te, th, tl, tr, ug, uk, ur, uz, vi, xh, yi, zh",1024
+StyleDistance/styledistance,roberta,sentence-similarity,"['SynthSTEL/styledistance_training_triplets', 'StyleDistance/synthstel']",124.6M,237.76,2024-07-17,1468,en,768
+sentence-transformers/sentence-t5-xxl,t5,sentence-similarity,[],4.86B,9281.88,2022-03-02,1465,en,768
+bhavyagiri/InLegal-Sbert,bert,sentence-similarity,['bhavyagiri/InLegal-Sbert-Dataset'],110.1M (Est),419.96,2023-10-01,1453,,768
+aari1995/German_Semantic_V3b,bert,sentence-similarity,[],335.2M,1278.77,2024-06-15,1417,de,1024
+omarelshehy/Arabic-Retrieval-v1.0,bert,sentence-similarity,[],135.2M,515.75,2024-12-03,1405,ar,768
+djovak/embedic-base,xlm-roberta,sentence-similarity,[],278.0M,1060.67,2024-07-06,1382,"multilingual, en, sr",768
+AAUBS/PatentSBERTa_V2,mpnet,sentence-similarity,[],109.5M (Est),417.73,2022-05-30,1361,,768
+corto-ai/nomic-embed-text-v1,nomic_bert,sentence-similarity,[],136.7M,521.6,2024-05-06,1356,en,768
+sbhargav/baseline-distilbert-tot24,distilbert,sentence-similarity,[],66.4M,253.16,2024-06-13,1349,,768
+sentence-transformers/msmarco-roberta-base-v3,roberta,sentence-similarity,[],124.6M,475.51,2022-03-02,1334,,768
+ohsuz/k-finance-sentence-transformer,roberta,sentence-similarity,['ohsuz/dacon'],110.6M,422.0,2024-03-04,1327,,768
+TurkuNLP/sbert-uncased-finnish-paraphrase,bert,sentence-similarity,[],124.5M,475.03,2022-03-02,1323,fi,768
+sentence-transformers/msmarco-distilroberta-base-v2,roberta,sentence-similarity,[],82.1M,313.27,2022-03-02,1281,,768
+trmteb/berturk-base_fine_tuned,bert,sentence-similarity,"['selmanbaysan/msmarco-tr_fine_tuning_dataset', 'selmanbaysan/fiqa-tr_fine_tuning_dataset', 'selmanbaysan/scifact-tr_fine_tuning_dataset', 'selmanbaysan/nfcorpus-tr_fine_tuning_dataset', 'selmanbaysan/multinli_tr_fine_tuning_dataset', 'selmanbaysan/snli_tr_fine_tuning_dataset', 'selmanbaysan/stsb-tr', 'selmanbaysan/wmt16_en_tr_fine_tuning_dataset', 'selmanbaysan/quora-tr_fine_tuning_dataset', 'selmanbaysan/xnli_tr_fine_tuning_dataset']",110.6M,421.99,2025-05-19,1271,,768
+djovak/embedic-large,xlm-roberta,sentence-similarity,[],559.9M,2135.86,2024-07-06,1262,"multilingual, en, sr",1024
+Metric-AI/armenian-text-embeddings-1,xlm-roberta,feature-extraction,[],278.0M,1060.67,2024-11-12,1258,"en, hy",768
+khoa-klaytn/bge-base-en-v1.5-angle,bert,feature-extraction,[],109.5M,208.84,2024-01-10,1254,en,768
+safora/persian-e5-large-scientific-retrieval,xlm-roberta,feature-extraction,[],559.9M,2135.86,2025-07-10,1246,fa,1024
+BlackKakapo/stsb-xlm-r-multilingual-ro,xlm-roberta,sentence-similarity,[],278.0M,1060.68,2022-10-07,1228,ro,768
+HIT-TMG/KaLM-embedding-multilingual-mini-instruct-v1.5,qwen2,sentence-similarity,[],494.0M,1884.61,2024-12-26,1224,,896
+sentence-transformers/stsb-distilbert-base,distilbert,sentence-similarity,[],66.4M,253.16,2022-03-02,1221,,768
+embaas/sentence-transformers-multilingual-e5-base,xlm-roberta,sentence-similarity,[],278.1M (Est),1060.72,2023-05-28,1180,,768
+marroyo777/bge-99GPT-v1,bert,sentence-similarity,[],33.4M,127.28,2024-09-28,1163,,384
+Lajavaness/bilingual-embedding-base,bilingual,sentence-similarity,[],278.0M,1060.67,2024-06-26,1138,,768
+KarBik/legal-french-matroshka,xlm-roberta,sentence-similarity,[],278.0M,1060.67,2024-10-09,1131,,768
+ricardoz/BERTugues-base-portuguese-cased,bert,fill-mask,['brwac'],110.1M,420.05,2023-08-07,1129,pt,768
+PartAI/Tooka-SBERT-V2-Large,bert,sentence-similarity,[],353.0M,1346.78,2025-05-13,1119,fa,1024
+OrcaDB/mxbai-large,bert,feature-extraction,[],335.1M,1278.51,2025-04-25,1113,en,1024
+rufimelo/Legal-BERTimbau-sts-large-ma-v3,bert,sentence-similarity,"['assin', 'assin2', 'stsb_multi_mt', 'rufimelo/PortugueseLegalSentences-v0']",334.4M,1275.67,2022-09-21,1057,pt,1024
+OrcaDB/gist-large,bert,sentence-similarity,[],335.1M,1278.51,2025-04-25,1054,en,1024
+sentence-transformers/msmarco-distilbert-multilingual-en-de-v2-tmp-lng-aligned,distilbert,sentence-similarity,[],134.7M,513.98,2022-03-02,1031,,768
+austinpatrickm/finetuned_bge_embeddings_v5_small_v1.5,bert,sentence-similarity,[],33.4M,127.28,2025-05-11,1030,,384
+embaas/sentence-transformers-gte-small,bert,sentence-similarity,[],16.7M (Est),63.69,2023-08-01,1013,,384
+shibing624/text2vec-base-chinese-sentence,ernie,sentence-similarity,['shibing624/nli-zh-all'],117.9M,449.96,2023-06-16,1004,zh,768
+KBLab/emotional-classification,bert,text-classification,[],124.7M (Est),475.73,2023-06-21,974,sv,768
+l3cube-pune/indic-sentence-bert-nli,bert,sentence-similarity,[],237.6M (Est),906.27,2023-03-04,967,"multilingual, en, hi, mr, kn, ta, te, ml, gu, or, pa, bn",768
+sentence-transformers/msmarco-roberta-base-ance-firstp,roberta,sentence-similarity,[],124.6M,477.77,2022-03-02,964,,768
+clips/e5-small-trm-nl,bert,sentence-similarity,"['clips/beir-nl-mmarco', 'clips/beir-nl-hotpotqa', 'clips/beir-nl-fever']",40.8M,77.92,2025-09-09,962,nl,384
+NLBSE/nlbse26_java,bert,text-classification,[],22.7M,86.65,2025-08-21,957,,384
+minishlab/M2V_multilingual_output,model2vec,,[],128.3M,978.62,2024-09-21,956,"multilingual, af, sq, am, ar, hy, as, az, eu, be, bn, bs, bg, my, ca, ceb, zh, co, hr, cs, da, nl, en, eo, et, fi, fr, fy, gl, ka, de, el, gu, ht, ha, haw, he, hi, hmn, hu, is, ig, id, ga, it, ja, jv, kn, kk, km, rw, ko, ku, ky, lo, la, lv, lt, lb, mk, mg, ms, ml, mt, mi, mr, mn, ne, no, ny, or, fa, pl, pt, pa, ro, ru, sm, gd, sr, st, sn, si, sk, sl, so, es, su, sw, sv, tl, tg, ta, tt, te, th, bo, tr, tk, ug, uk, ur, uz, vi, cy, wo, xh, yi, yo, zu",256
+rufimelo/bert-large-portuguese-cased-sts,bert,sentence-similarity,"['assin', 'assin2', 'stsb_multi_mt']",334.4M,1275.67,2022-10-26,954,pt,1024
+mihirsingh141/retriever_module,mpnet,sentence-similarity,[],109.5M,417.68,2025-10-08,945,en,768
+jmbrito/ptbr-similarity-e5-small,bert,sentence-similarity,['assin2'],117.7M (Est),448.88,2023-08-25,933,"pt, en",384
+Trendyol/TY-ecomm-embed-multilingual-base-v1.2.0,new,sentence-similarity,[],305.4M,1164.9,2025-05-06,931,"tr, ar, en, de, bg, hu, ro, sk, pl, cs, el",768
+xmanii/maux-gte-persian,new,sentence-similarity,[],305.4M,1164.9,2024-10-14,929,,768
+sergeyzh/LaBSE-ru-turbo,bert,sentence-similarity,"['IlyaGusev/gazeta', 'zloelias/lenta-ru']",128.3M,489.62,2024-06-27,922,ru,768
+Gameselo/STS-multilingual-mpnet-base-v2,xlm-roberta,sentence-similarity,[],278.0M,1060.67,2024-06-07,911,,768
+mrp/simcse-model-m-bert-thai-cased,bert,sentence-similarity,[],177.9M (Est),678.53,2022-03-02,907,,768
+Jaume/gemma-2b-embeddings,gemma,sentence-similarity,[],2.51B,9560.31,2024-06-29,893,,2048
+AhmedZaky1/DIMI-embedding-v4,new,sentence-similarity,['silma-ai/silma-arabic-english-sts-dataset-v1.0'],305.4M,1164.9,2025-05-30,875,"ar, en",768
+sentence-transformers/stsb-distilroberta-base-v2,roberta,sentence-similarity,[],82.1M,313.27,2022-03-02,862,,768
+mchochlov/codebert-base-cd-ft,roberta,sentence-similarity,[],124.7M (Est),475.57,2022-08-16,848,,768
+richinfoai/ritrieve_zh_v1,bert,sentence-similarity,"['BAAI/Infinity-Instruct', 'opencsg/chinese-fineweb-edu']",325.5M,1248.82,2025-03-25,846,zh,1792
+TomatenMarc/WRAPresentations,roberta,sentence-similarity,[],134.9M (Est),514.67,2023-08-02,844,en,768
+mixedbread-ai/mxbai-embed-2d-large-v1,bert,feature-extraction,[],335.1M,639.27,2024-03-04,844,en,1024
+sentence-transformers-testing/stsb-bert-tiny-openvino-quantized-only,bert,sentence-similarity,[],4.4M,16.73,2024-11-14,844,,128
+KennethTM/MiniLM-L6-danish-encoder,bert,sentence-similarity,"['squad', 'eli5', 'sentence-transformers/embedding-training-data']",22.7M,86.65,2024-01-09,837,da,384
+sentence-transformers/roberta-base-nli-mean-tokens,roberta,sentence-similarity,[],124.6M,475.51,2022-03-02,827,,768
+ls-da3m0ns/bge_large_medical,bert,sentence-similarity,[],335.1M,1278.51,2024-02-28,819,,1024
+johnpaulbin/jina-embeddings-v3-128,model2vec,,[],32.0M,122.07,2025-04-24,809,"multilingual, af, am, ar, as, az, be, bg, bn, br, bs, ca, cs, cy, da, de, el, en, eo, es, et, eu, fa, fi, fr, fy, ga, gd, gl, gu, ha, he, hi, hr, hu, hy, id, is, it, ja, jv, ka, kk, km, kn, ko, ku, ky, la, lo, lt, lv, mg, mk, ml, mn, mr, ms, my, ne, nl, no, om, or, pa, pl, ps, pt, ro, ru, sa, sd, si, sk, sl, so, sq, sr, su, sv, sw, ta, te, th, tl, tr, ug, uk, ur, uz, vi, xh, yi, zh",128
+antoinelouis/french-me5-base,xlm-roberta,sentence-similarity,[],114.6M,437.23,2024-10-06,796,fr,768
+mohamed2811/Muffakir_Embedding_V2,xlm-roberta,sentence-similarity,"['castorini/mr-tydi', 'hsseinmz/arcd', 'Omartificial-Intelligence-Space/Arabic-finanical-rag-embedding-dataset', 'arbml/Arabic_RC']",362.2M,1381.6,2025-05-23,788,ar,1024
+serbog/multilingual-e5-large-skill-job-matcher,xlm-roberta,sentence-similarity,[],559.9M (Est),2135.94,2023-09-15,784,,1024
+TechWolf/ConTeXT-Skill-Extraction-base,mpnet,sentence-similarity,[],109.5M,417.68,2024-12-21,778,,768
+infly/inf-retriever-v1,qwen2,sentence-similarity,[],7.07B,13483.31,2024-12-23,774,"en, zh",3584
+sentence-transformers/bert-large-nli-mean-tokens,bert,sentence-similarity,[],335.1M,1278.51,2022-03-02,766,,1024
+NghiemAbe/Vi-Legal-Bi-Encoder-v2,roberta,sentence-similarity,[],135.0M,515.0,2024-06-08,745,vi,768
+nuvocare/WikiMedical_sent_biobert,bert,sentence-similarity,['nuvocare/WikiMedical_sentence_similarity'],108.3M,413.19,2023-10-18,744,,768
+potsu-potsu/bge-base-biomedical-matryoshka-v3,bert,sentence-similarity,[],109.5M,417.66,2025-06-09,737,en,768
+intfloat/e5-base-unsupervised,bert,sentence-similarity,[],109.5M,417.67,2023-01-31,721,en,768
+PORTULAN/serafim-335m-portuguese-pt-sentence-encoder,bert,sentence-similarity,[],334.4M,1275.66,2024-07-04,714,pt,1024
+sentence-transformers/facebook-dpr-question_encoder-multiset-base,bert,sentence-similarity,[],109.5M,417.67,2022-03-02,702,,768
+jinaai/jina-embedding-t-en-v1,bert,sentence-similarity,['jinaai/negation-dataset'],14.4M (Est),54.77,2023-07-21,702,en,312
+BorisTM/bge-m3_en_ru,xlm-roberta,sentence-similarity,[],359.0M,1369.62,2024-06-14,702,"ru, en",1024
+efederici/sentence-bert-base,bert,sentence-similarity,['stsb_multi_mt'],109.9M (Est),419.42,2022-03-27,696,it,768
+ssmits/Qwen2.5-7B-embed-base,qwen2,text-classification,[],7.07B,13486.17,2024-11-24,691,"zho, eng, fra, spa, por, deu, ita, rus, jpn, kor, vie, tha, ara",3584
+DejanX13/ISO_embedding_1000,xlm-roberta,sentence-similarity,[],559.9M,2135.86,2024-06-17,687,,1024
+maastrichtlawtech/dpr-legal-french,camembert,sentence-similarity,['maastrichtlawtech/lleqa'],110.6M,422.01,2024-06-04,685,fr,768
+Mozilla/smart-tab-embedding,bert,sentence-similarity,[],22.7M,86.65,2024-12-16,683,,384
+benja-d/paraphrase-spanish-distilroberta-finetuned-chatbot,roberta,sentence-similarity,[],124.6M,475.51,2025-07-17,678,es,768
+sentence-transformers/stsb-bert-base,bert,sentence-similarity,[],109.5M,417.67,2022-03-02,668,,768
+DMetaSoul/Dmeta-embedding-zh,bert,feature-extraction,[],102.7M (Est),391.68,2024-01-25,654,"zh, en",768
+newmindai/TurkEmbed4Retrieval,new,sentence-similarity,[],305.4M,1164.9,2025-07-30,652,,768
+aspire/acge_text_embedding,bert,sentence-similarity,[],326.0M,625.44,2024-03-09,640,,1792
+nickprock/multi-sentence-BERTino,distilbert,sentence-similarity,"['stsb_multi_mt', 'unicamp-dl/mmarco']",67.6M,257.79,2024-01-10,630,it,768
+myrkur/sentence-transformer-parsbert-fa-2.0,bert,sentence-similarity,['myrkur/persian-blog-QA'],162.8M,621.21,2024-12-10,628,fa,768
+infgrad/stella-base-zh-v2,bert,sentence-similarity,[],51.3M (Est),195.88,2023-10-13,617,,768
+nezahatkorkmaz/turkce-embedding-bge-m3,xlm-roberta,sentence-similarity,"['nezahatkorkmaz/turkce-embedding-eslestirme-ucluler', 'nezahatkorkmaz/turkce-embedding-sts-degerlendirme', 'nezahatkorkmaz/turkce-embedding-eslestirme-ciftler']",567.8M,2165.86,2025-10-14,613,tr,1024
+sdadas/st-polish-paraphrase-from-mpnet,roberta,sentence-similarity,[],124.4M,474.74,2022-07-25,601,pl,768
+exp-models/dragonkue-KoEn-E5-Tiny,bert,sentence-similarity,[],37.5M,143.14,2025-05-13,597,"ko, en",384
+zeroentropy/zerank-2,qwen3,text-ranking,[],4.02B,7672.29,2025-11-19,595,en,2560
+CatSchroedinger/nomic-v1.5-financial-matryoshka,nomic_bert,sentence-similarity,[],136.7M,521.6,2025-02-01,590,en,768
+d0rj/e5-base-en-ru,xlm-roberta,sentence-similarity,[],132.4M,504.91,2023-09-21,588,"en, ru",768
+upskyy/e5-base-korean,xlm-roberta,sentence-similarity,[],278.0M,1060.67,2024-08-09,582,"multilingual, af, am, ar, as, az, be, bg, bn, br, bs, ca, cs, cy, da, de, el, en, eo, es, et, eu, fa, fi, fr, fy, ga, gd, gl, gu, ha, he, hi, hr, hu, hy, id, is, it, ja, jv, ka, kk, km, kn, ko, ku, ky, la, lo, lt, lv, mg, mk, ml, mn, mr, ms, my, ne, nl, no, om, or, pa, pl, ps, pt, ro, ru, sa, sd, si, sk, sl, so, sq, sr, su, sv, sw, ta, te, th, tl, tr, ug, uk, ur, uz, vi, xh, yi, zh",768
+prdev/mini-gte,distilbert,sentence-similarity,[],66.4M,253.16,2025-01-29,578,en,768
+Krelle/e5-small-v2-imo-pairs,bert,sentence-similarity,[],33.4M,127.28,2025-11-10,578,,384
+trmteb/turkish-embedding-model,bert,sentence-similarity,['trmteb/cleaned_turkish_embedding_model_training_data_colab'],110.6M,421.99,2025-05-19,577,,768
+sergeyzh/LaBSE-ru-sts,bert,sentence-similarity,[],129.0M,492.1,2024-03-24,566,ru,768
+swardiantara/one-crk10-m0.5-e5-b128-L6,bert,sentence-similarity,[],22.7M,86.65,2025-04-06,562,,384
+StyleDistance/mstyledistance,xlm-roberta,feature-extraction,['StyleDistance/mstyledistance_training_triplets'],278.0M,530.35,2024-11-21,559,,768
+Lihuchen/pearl_base,bert,feature-extraction,[],109.5M,417.66,2024-02-16,556,en,768
+tollefj/norbert3-multiloss-embedder,Unknown,sentence-similarity,[],126.6M,494.9,2024-04-05,552,"no, nb, nn",768
+xmanii/maux-gte-persian-v2,new,sentence-similarity,['xmanii/maux-gte-10k-public'],305.4M,1164.9,2024-12-25,547,,768
+l3cube-pune/hindi-sentence-similarity-sbert,bert,sentence-similarity,[],237.6M,906.23,2022-11-05,544,hi,768
+sentence-transformers/facebook-dpr-question_encoder-single-nq-base,bert,sentence-similarity,[],109.5M,417.67,2022-03-02,540,,768
+h4g3n/multilingual-MiniLM-L12-de-en-es-fr-it-nl-pl-pt,bert,sentence-similarity,[],103.5M,394.67,2024-05-07,538,"de, en, es, fr, it, nl, pl, pt",384
+clips/e5-base-trm-nl,xlm-roberta,sentence-similarity,"['clips/beir-nl-mmarco', 'clips/beir-nl-hotpotqa', 'clips/beir-nl-fever']",124.4M,237.38,2025-09-09,536,nl,768
+sdadas/mmlw-e5-large,xlm-roberta,sentence-similarity,[],559.9M,2135.86,2023-11-17,533,pl,1024
+swardiantara/MultiSource-full-cdk3-m0.5-e5-b128-L12,bert,sentence-similarity,[],33.4M,127.28,2025-11-20,530,,384
+dell-research-harvard/lt-un-data-fine-fine-en,mpnet,sentence-similarity,[],109.5M,417.68,2023-08-28,527,en,768
+efederici/sentence-BERTino-v2-mmarco-4m,distilbert,sentence-similarity,[],66.8M (Est),254.89,2023-07-07,526,it,768
+bi-matrix/gmatrix-embedding1,deberta-v2,sentence-similarity,['kornlu'],185.3M,706.85,2024-06-10,522,ko,768
+sentence-transformers/nli-roberta-large,roberta,sentence-similarity,[],355.4M,1355.64,2022-03-02,517,,1024
+NLBSE/nlbse26_python,bert,text-classification,[],22.7M,86.65,2025-08-21,514,,384
+farhana1996/unsupervised-simcse-bangla-sbert,xlm-roberta,sentence-similarity,[],278.0M,1060.67,2025-02-13,511,,768
+newmindai/TurkEmbed4STS,new,sentence-similarity,['emrecan/all-nli-tr'],305.4M,1164.9,2025-01-15,508,tr,768
+sentence-transformers-testing/all-nli-bert-tiny-dense,bert,sentence-similarity,[],4.4M,16.86,2024-09-10,506,,256
+arinze/address-match-abp-v2,bert,sentence-similarity,[],22.7M (Est),86.73,2022-11-21,504,,32
+anass1209/resume-job-matcher-all-MiniLM-L6-v2,bert,sentence-similarity,[],22.7M,86.65,2025-04-16,499,,384
+Omartificial-Intelligence-Space/Arabert-all-nli-triplet-Matryoshka,bert,sentence-similarity,['Omartificial-Intelligence-Space/Arabic-NLi-Triplet'],135.2M,515.74,2024-06-16,498,ar,768
+baconnier/Finance2_embedding_small_en-V1.5,bert,sentence-similarity,['baconnier/finance_dataset_small_private'],33.4M,127.28,2024-06-09,496,,384
+denaya/indoSBERT-large,bert,sentence-similarity,[],335.4M (Est),1279.6,2023-07-27,489,id,256
+syang687/FinSentenceBERT,mpnet,sentence-similarity,[],109.5M,417.68,2024-07-24,481,,768
+NLBSE/nlbse26_pharo,bert,text-classification,[],22.7M,86.65,2025-08-21,475,,384
+mhiveai/Qwen-Insure,qwen3,sentence-similarity,[],595.8M,2272.74,2025-08-26,470,,1024
+mrhimanshu/finetuned-bge-m3,xlm-roberta,sentence-similarity,[],567.8M,2165.86,2025-03-20,465,,1024
+l3cube-pune/tamil-sentence-similarity-sbert,bert,sentence-similarity,[],237.6M (Est),906.27,2023-02-25,464,ta,768
+Muennighoff/SGPT-1.3B-weightedmean-msmarco-specb-bitfit,gpt_neo,feature-extraction,[],1.34B (Est),5114.65,2022-03-02,452,,2048
+intfloat/e5-large-unsupervised,bert,sentence-similarity,[],335.1M,1278.51,2023-01-31,452,,1024
+telepix/PIXIE-Rune-Preview,xlm-roberta,feature-extraction,[],567.8M,2165.86,2025-07-01,451,,1024
+BAAI/bge-reasoner-embed-qwen3-8b-0923,qwen3,feature-extraction,[],7.57B,28871.22,2025-09-22,444,,4096
+NYTK/sentence-transformers-experimental-hubert-hungarian,bert,sentence-similarity,[],110.6M (Est),422.04,2023-07-11,426,,768
+lwolfrum2/careerbert-jg,bert,sentence-similarity,[],109.9M,419.36,2025-02-26,423,,768
+Fremtind/norsbert4-large,Unknown,sentence-similarity,"['Fremtind/all-nli-norwegian', 'NbAiLab/ndla_parallel_paragraphs']",359.0M,1369.69,2025-09-23,422,,960
+redis/langcache-embed-v3.1,bert,sentence-similarity,['redis/sentencepairs-v3-triplets'],22.6M,43.05,2025-10-15,420,,384
+pritamdeka/S-Scibert-snli-multinli-stsb,bert,sentence-similarity,[],109.9M (Est),419.38,2022-03-02,419,,768
+alfaneo/bertimbau-base-portuguese-sts,bert,sentence-similarity,[],108.9M (Est),415.59,2022-07-04,415,,768
+sentence-transformers/nq-distilbert-base-v1,distilbert,sentence-similarity,[],66.4M,253.16,2022-03-02,414,,768
+Stern5497/sbert-legal-xlm-roberta-base,roberta,sentence-similarity,[],184.4M (Est),703.29,2023-05-22,414,,768
+kinit/slovakbert-sts-stsb,roberta,sentence-similarity,['glue'],124.7M (Est),475.56,2022-03-02,412,,768
+sentence-transformers/bert-base-nli-max-tokens,bert,sentence-similarity,[],109.5M,417.67,2022-03-02,410,,768
+stjiris/bert-large-portuguese-cased-legal-mlm-sts-v1.0,bert,sentence-similarity,"['assin', 'assin2', 'stjiris/portuguese-legal-sentences-v1.0']",334.4M,1275.67,2022-11-22,399,,1024
+Wissam42/sentence-croissant-llm-base,llama,sentence-similarity,['stsb_multi_mt'],1.28B (Est),4882.45,2024-02-07,397,,2048
+MongoDB/mdbr-leaf-ir,bert,sentence-similarity,[],22.6M,87.22,2025-08-08,395,,768
+DeepMount00/Ita-Search,qwen3,sentence-similarity,[],595.8M,2272.74,2025-07-15,389,,1024
+philschmid/bge-base-financial-matryoshka,bert,sentence-similarity,[],109.5M,417.66,2024-06-03,387,,768
+DataikuNLP/paraphrase-multilingual-MiniLM-L12-v2,bert,sentence-similarity,[],117.7M (Est),448.89,2022-03-02,386,,384
+jxm/cde-small-v1,Unknown,feature-extraction,[],281.1M,1072.5,2024-09-24,384,,768
+wilsonmarciliojr/bertimbau-embed-nli,bert,sentence-similarity,[],108.9M,415.53,2025-04-24,379,,768
+ostoveland/SBertBaseMittanbudver3,bert,sentence-similarity,[],355.1M (Est),1354.73,2024-12-07,377,,768
+Aremaki/sentence-camembert-bio,camembert,sentence-similarity,[],110.6M,422.01,2024-05-27,375,,768
+google/embeddinggemma-300m-qat-q4_0-unquantized,Unknown,sentence-similarity,[],307.6M (Est),1173.36,2025-08-22,371,,768
+ipipan/silver-retriever-base-v1.1,bert,sentence-similarity,"['ipipan/polqa', 'ipipan/maupqa']",124.4M,474.74,2023-11-27,370,,768
+Yunika/sentence-transformer-nepali,bert,sentence-similarity,[],237.6M,906.23,2024-04-17,368,,768
+pierluigic/xl-lexeme,xlm-roberta,sentence-similarity,[],559.9M (Est),2135.95,2023-05-14,365,,1024
+aari1995/German_Semantic_V3,bert,sentence-similarity,[],335.2M,1278.77,2024-06-23,363,,1024
+PartAI/Tooka-SBERT,bert,sentence-similarity,[],353.0M,1346.78,2024-12-03,363,,1024
+mini1013/master_item_top_bt_flat,roberta,text-classification,[],110.6M,422.0,2024-12-30,363,,768
+Msobhi/Persian_Sentence_Embedding_v3,xlm-roberta,sentence-similarity,"['persiannlp/parsinlu_entailment', 'Gholamreza/pquad', 'sinarashidi/alpaca-persian', 'sentence-transformers/miracl', 'SajjadAyoubi/persian_qa']",559.9M,2135.86,2024-09-01,362,,1024
+oguuzhansahin/bi-encoder-mnrl-dbmdz-bert-base-turkish-cased-margin_3.0-msmarco-tr-10k,bert,sentence-similarity,[],110.6M,421.99,2023-12-09,361,,768
+prashpathak/xlscout_standigger_2_aug,bert,sentence-similarity,[],109.5M,417.66,2024-08-02,360,,768
+thenlper/gte-small-zh,bert,sentence-similarity,[],30.3M,57.73,2023-11-08,356,,512
+iris49/3gpp-embedding-model-v0,bert,sentence-similarity,[],109.5M,417.66,2025-03-14,356,,768
+mghuibregtse/biolinkbert-large-simcse-rat,bert,sentence-similarity,[],333.5M,1272.15,2025-04-24,356,,1024
+alikia2x/jina-embedding-v3-m2v-1024,model2vec,,[],256.0M,976.57,2025-02-07,352,,1024
+sentence-transformers/nli-bert-base-cls-pooling,bert,sentence-similarity,[],109.5M,417.67,2022-03-02,351,,768
+Kyleiwaniec/COS_TAPT_n_RoBERTa-sts-e3_OnlineContrastiveLoss_2023-10-16,roberta,sentence-similarity,[],355.4M (Est),1355.72,2023-10-16,351,,1024
+NohTow/french-bge-m3,xlm-roberta,sentence-similarity,[],358.4M,1367.1,2024-10-15,350,,1024
+silma-ai/silma-embedding-sts-v0.1,bert,sentence-similarity,[],135.2M,515.74,2024-10-13,349,,768
+DejanX13/Poverenik_embedding_doc_2000,xlm-roberta,sentence-similarity,[],559.9M,2135.86,2024-09-19,346,,1024
+qilowoq/bge-m3-en-ru,xlm-roberta,sentence-similarity,[],374.9M,1430.29,2024-09-05,345,,1024
+silma-ai/silma-embedding-matryoshka-v0.1,bert,sentence-similarity,[],135.2M,515.74,2024-10-12,343,,768
+danfeg/AraBERT_Finetuned-COMB-7443,bert,sentence-similarity,[],369.4M,1409.28,2024-03-22,342,,1024
+xmanii/maux-gte-persian-v3,new,sentence-similarity,['mshojaei77/Persian_sft'],305.4M,1164.9,2025-05-09,336,,768
+wwydmanski/all-mpnet-base-v2-legal-v0.1,mpnet,sentence-similarity,[],109.5M,208.85,2025-01-16,328,,768
+h2oai/embeddinggemma-300m-qat-q8_0-unquantized,gemma3_text,sentence-similarity,[],302.9M,1173.36,2025-09-25,324,,768
+LazarusNLP/all-indobert-base-v2,bert,sentence-similarity,"['indonli', 'indolem/indo_story_cloze', 'unicamp-dl/mmarco', 'miracl/miracl', 'SEACrowd/wrete', 'SEACrowd/indolem_ntp', 'khalidalt/tydiqa-goldp', 'SEACrowd/facqa', 'indonesian-nlp/lfqa_id', 'jakartaresearch/indoqa', 'jakartaresearch/id-paraphrase-detection']",124.4M,474.73,2024-01-26,320,,768
+flax-sentence-embeddings/all_datasets_v3_MiniLM-L12,bert,sentence-similarity,[],33.4M (Est),127.32,2022-03-02,318,,384
+agentlans/all-MiniLM-L6-v2-nli,bert,text-classification,[],22.7M,86.66,2024-11-14,317,,384
+dell-research-harvard/lt-wikidata-comp-multi,xlm-roberta,sentence-similarity,[],278.0M,1060.67,2023-08-29,314,,768
+ys7yoo/sentence-roberta-large-kor-sts,roberta,sentence-similarity,[],336.7M (Est),1284.37,2023-03-31,310,,1024
+clips/e5-large-trm-nl,xlm-roberta,sentence-similarity,"['clips/beir-nl-mmarco', 'clips/beir-nl-hotpotqa', 'clips/beir-nl-fever']",355.1M,1354.61,2025-09-15,310,,1024
+liddlefish/privacy_embedding_rag_10k_base_15_final,bert,feature-extraction,[],109.5M,417.66,2024-06-12,305,,768
+valuesimplex-ai-lab/Fin-Retriever-base,bert,sentence-similarity,[],112.9M (Est),430.62,2025-07-26,305,,768
+shtilev/medical_embedded_v5,xlm-roberta,sentence-similarity,[],278.0M,1060.67,2025-07-12,303,,768
+PaDaS-Lab/xlm-roberta-base-msmarco,xlm-roberta,sentence-similarity,[],278.0M,1060.67,2025-02-04,298,,768
+guyhadad01/EncodeRec,bert,sentence-similarity,['McAuley-Lab/Amazon-Reviews-2023'],22.7M,173.31,2025-08-19,293,,384
+hamtaai/bge-m3-hadith,xlm-roberta,sentence-similarity,[],567.8M,4331.71,2025-09-14,293,,1024
+hanhainebula/reason-embed-qwen3-8b-0928,qwen3,feature-extraction,[],7.57B,28871.22,2025-10-11,293,,4096
+ToolBench/ToolBench_IR_bert_based_uncased,bert,sentence-similarity,[],109.5M (Est),417.71,2023-07-27,290,,768
+Nashhz/SBERT_KFOLD_Job_Descriptions_to_Skills,bert,sentence-similarity,[],22.7M,86.65,2024-12-23,287,,384
+l3cube-pune/telugu-sentence-similarity-sbert,bert,sentence-similarity,[],237.6M (Est),906.27,2023-02-25,286,,768
+hamtaai/e5-large-hadith-v2,xlm-roberta,sentence-similarity,[],559.9M,4271.71,2025-09-14,285,,1024
+nomic-ai/nomic-embed-text-v1-unsupervised,nomic_bert,sentence-similarity,[],136.7M (Est),521.62,2024-01-15,280,,768
+sentence-transformers/distilbert-base-nli-stsb-quora-ranking,distilbert,sentence-similarity,[],66.4M,253.16,2022-03-02,279,,768
+mrm8488/multilingual-e5-large-ft-sts-spanish-matryoshka-768-16-5e,xlm-roberta,sentence-similarity,[],559.9M,2135.86,2024-06-01,277,,1024
+Tarka-AIR/Tarka-Embedding-350M-V1,lfm2_bidirec,feature-extraction,[],354.5M,676.14,2025-11-11,277,,1024
+Gameselo/french-multilingual-e5-large-instruct,xlm-roberta,sentence-similarity,[],342.0M,1304.6,2025-03-04,276,,1024
+pritamdeka/SapBERT-mnli-snli-scinli-scitail-mednli-stsb,bert,sentence-similarity,[],109.5M (Est),417.72,2022-11-03,275,,768
+intfloat/e5-small-unsupervised,bert,sentence-similarity,[],33.4M,127.28,2023-01-31,274,,384
+nasa-impact/nasa-smd-ibm-st-v2,roberta,sentence-similarity,[],62.3M (Est),237.77,2024-02-20,273,,768
+antoinelouis/french-bge-m3,xlm-roberta,sentence-similarity,[],349.8M,1334.6,2024-10-06,273,,1024
+facebook/drama-1b,llama,sentence-similarity,[],1.24B,4714.27,2025-02-25,272,,2048
+d0rj/e5-large-en-ru,xlm-roberta,sentence-similarity,[],365.6M,1394.84,2023-09-18,271,,1024
+sergioburdisso/dialog2flow-joint-bert-base,bert,sentence-similarity,"['Salesforce/dialogstudio', 'sergioburdisso/dialog2flow-dataset']",109.5M,417.66,2024-10-21,271,,768
+rbhatia46/financial-rag-matryoshka,new,sentence-similarity,[],434.1M,1656.14,2024-07-08,270,,1024
+sentence-transformers/stsb-bert-large,bert,sentence-similarity,[],335.1M,1278.51,2022-03-02,266,,1024
+imvladikon/sentence_transformers_alephbertgimmel_small,bert,sentence-similarity,"['imvladikon/stsb_he', 'imvladikon/wikianswers_hebrew']",78.7M (Est),300.14,2023-11-22,263,,512
+Muennighoff/SBERT-base-nli-v2,bert,sentence-similarity,[],109.5M (Est),417.72,2022-03-02,259,,768
+Manal0809/medical-term-similarity,bert,sentence-similarity,[],22.7M,86.65,2025-03-18,258,,384
+sentence-transformers/msmarco-distilbert-base-v2,distilbert,sentence-similarity,[],66.4M,253.16,2022-03-02,256,,768
+sdadas/mmlw-e5-small,bert,sentence-similarity,[],117.7M,448.83,2023-11-17,256,,384
+super-cinnamon/fewshot-followup-multi-e5,bert,text-classification,[],117.7M,448.83,2023-12-12,256,,384
+minhquan6203/paraphrase-vietnamese-law,xlm-roberta,sentence-similarity,[],278.0M,1060.67,2024-06-03,255,,768
+pkshatech/RoSEtta-base-ja,retrieva-bert,sentence-similarity,"['hpprc/emb', 'hpprc/mqa-ja', 'google-research-datasets/paws-x']",190.4M,726.31,2024-08-22,253,,768
+facebook/drama-base,llama,sentence-similarity,[],211.8M,807.83,2025-02-24,252,,768
+djovak/embedic-small,bert,sentence-similarity,[],117.7M,448.83,2024-07-06,251,,384
+sentence-transformers/roberta-large-nli-mean-tokens,roberta,sentence-similarity,[],355.4M,1355.64,2022-03-02,249,,1024
+faodl/20250909_model_g20_multilabel_MiniLM-L12-all-labels-artificial-governance-multi-output,bert,text-classification,[],117.7M,448.83,2025-09-12,247,,384
+krlvi/sentence-t5-base-nlpl-code_search_net,t5,sentence-similarity,[],110.2M (Est),420.48,2022-11-16,246,,768
+sentence-transformers/paraphrase-albert-base-v2,albert,sentence-similarity,[],11.7M,44.58,2022-03-02,241,,768
+LamaDiab/V7MiniLM-Synonyms-SemanticEngine,bert,sentence-similarity,[],22.7M,346.62,2025-11-20,240,,384
+friedrichor/Unite-Base-Qwen2-VL-2B,qwen2_vl,feature-extraction,['friedrichor/Unite-Base-Retrieval-Train'],2.21B,4213.38,2025-05-21,238,,1536
+rufimelo/Legal-BERTimbau-sts-base,bert,sentence-similarity,"['assin', 'assin2', 'rufimelo/PortugueseLegalSentences-v0']",108.9M,415.53,2022-07-30,237,,768
+LazarusNLP/all-indobert-base-v4,bert,sentence-similarity,"['indonli', 'indolem/indo_story_cloze', 'unicamp-dl/mmarco', 'miracl/miracl', 'nthakur/swim-ir-monolingual', 'LazarusNLP/multilingual-NLI-26lang-2mil7-id', 'SEACrowd/wrete', 'SEACrowd/indolem_ntp', 'khalidalt/tydiqa-goldp', 'SEACrowd/facqa', 'indonesian-nlp/lfqa_id', 'jakartaresearch/indoqa', 'jakartaresearch/id-paraphrase-detection']",124.4M,474.73,2024-05-15,236,,768
+Sampath1987/EnergyEmbed-v1,new,sentence-similarity,['Sampath1987/offshore_energy_v1'],305.4M,1164.9,2025-10-10,236,,768
+HIT-TMG/KaLM-embedding-multilingual-mini-instruct-v1,qwen2,sentence-similarity,[],494.0M,1884.61,2024-10-23,230,,896
+redis/langcache-embed-experimental,bert,sentence-similarity,['redis/langcache-sentencepairs-v2'],22.7M,43.33,2025-09-29,229,,384
+sentence-transformers/bert-base-nli-cls-token,bert,sentence-similarity,[],109.5M,417.67,2022-03-02,228,,768
+deepset/all-mpnet-base-v2-table,mpnet,sentence-similarity,[],109.5M,417.68,2022-04-29,228,,768
+Lihuchen/pearl_small,bert,feature-extraction,[],33.4M,127.28,2024-02-04,227,,384
+mpi-inno-comp/pat_specter,bert,sentence-similarity,['mpi-inno-comp/paecter_dataset'],109.9M (Est),419.37,2024-02-29,227,,768
+l3cube-pune/bengali-sentence-similarity-sbert,bert,sentence-similarity,[],237.6M (Est),906.27,2023-02-25,223,,768
+minishlab/potion-science-32M,model2vec,,[],31.9M,121.51,2024-11-05,222,,256
+jinaai/jina-embedding-l-en-v1,t5,sentence-similarity,['jinaai/negation-dataset'],335.0M (Est),1277.78,2023-07-09,221,,1024
+smart-tribune/sentence-transformers-multilingual-e5-large,xlm-roberta,sentence-similarity,[],559.9M (Est),2135.93,2025-06-20,221,,1024
+taxstreem/numens-finbert,bert,sentence-similarity,[],109.5M,417.66,2025-11-13,220,,768
+bcwarner/PubMedBERT-base-uncased-sts-combined,bert,sentence-similarity,[],109.5M,417.66,2024-02-02,219,,768
+PartAI/Tooka-SBERT-V2-Small,bert,sentence-similarity,[],122.9M,468.87,2025-05-13,219,,768
+pritamdeka/S-PubMedBert-MS-MARCO-SCIFACT,bert,sentence-similarity,[],109.5M (Est),417.72,2022-03-02,218,,768
+asmud/nomic-embed-indonesian,nomic_bert,sentence-similarity,[],136.7M,521.6,2025-07-31,218,,768
+dguzh/geo-all-distilroberta-v1,roberta,sentence-similarity,[],82.1M,313.27,2024-04-26,217,,768
+Tarka-AIR/Tarka-Embedding-150M-V1,gemma3_text,feature-extraction,[],151.0M,594.03,2025-11-04,217,,768
+cyberagent/xlm-roberta-large-jnli-jsick,xlm-roberta,,"['jnli', 'jsick']",559.9M (Est),2135.96,2022-10-24,214,,1024
+tss-deposium/gemma-deposium-768d,model2vec,sentence-similarity,[],196.4M,374.61,2025-10-12,214,,768
+sdadas/mmlw-retrieval-e5-large,xlm-roberta,sentence-similarity,[],559.9M,1067.95,2023-10-18,213,,1024
+XenArcAI/SparkEmbedding-300m,gemma3_text,sentence-similarity,[],302.9M,1173.36,2025-11-06,213,,768
+dmlls/all-mpnet-base-v2-negation,mpnet,sentence-similarity,"['s2orc', 'flax-sentence-embeddings/stackexchange_xml', 'ms_marco', 'gooaq', 'yahoo_answers_topics', 'code_search_net', 'search_qa', 'eli5', 'snli', 'multi_nli', 'wikihow', 'natural_questions', 'trivia_qa', 'embedding-data/sentence-compression', 'embedding-data/flickr30k-captions', 'embedding-data/altlex', 'embedding-data/simple-wiki', 'embedding-data/QQP', 'embedding-data/SPECTER', 'embedding-data/PAQ_pairs', 'embedding-data/WikiAnswers', 'tum-nlp/cannot-dataset']",109.5M,417.68,2023-04-07,212,,768
+antoinelouis/biencoder-camembert-base-mmarcoFR,camembert,sentence-similarity,['unicamp-dl/mmarco'],110.6M,422.01,2023-05-22,211,,768
+KennethEnevoldsen/dfm-sentence-encoder-large-exp2-no-lang-align,bert,sentence-similarity,[],355.1M (Est),1354.67,2023-11-15,210,,1024
+kakao1513/KURE-legal-ft-v1,xlm-roberta,sentence-similarity,[],567.8M,2165.86,2025-04-23,209,,1024
+Muennighoff/SBERT-large-nli-v2,bert,sentence-similarity,[],335.2M (Est),1278.61,2022-03-02,206,,1024
+RIOLITE/products_matching_aumet,bert,sentence-similarity,[],22.7M (Est),86.68,2023-05-02,206,,384
+textgain/allnli-GroNLP-bert-base-dutch-cased,bert,sentence-similarity,[],109.2M (Est),416.39,2023-01-16,204,,768
+uaritm/multilingual_en_uk_pl_ru,xlm-roberta,sentence-similarity,['Helsinki-NLP/tatoeba_mt'],278.0M,1060.68,2023-05-12,204,,768
+OpenVoiceOS/ovos-model2vec-intents-potion-32M,Unknown,,"['Jarbas/ovos-llm-augmented-intents', 'Jarbas/ovos-weather-intents', 'Jarbas/music_queries_templates', 'Jarbas/OVOSGitLocalize-Intents', 'Jarbas/ovos_intent_examples', 'Jarbas/ovos-common-query-intents']",32.3M,123.22,2025-05-08,204,,512
+shawhin/distilroberta-ai-job-embeddings,roberta,sentence-similarity,['shawhin/ai-job-embedding-finetuning'],82.1M,313.27,2025-01-21,203,,768
+mini1013/master_item_top_el_flat,roberta,text-classification,[],110.6M,422.0,2025-01-26,202,,768
+wjunwei/ecommerce_text_embedding,bert,sentence-similarity,[],109.5M,417.66,2024-06-29,200,,768
+ng3owb/sentiment-embedding-model,xlm-roberta,sentence-similarity,[],559.9M,4271.71,2024-12-24,200,,1024
+Huffon/sentence-klue-roberta-base,roberta,,['klue'],110.6M (Est),422.05,2022-03-02,198,,768
+mrm8488/distiluse-base-multilingual-cased-v2-finetuned-stsb_multi_mt-es,distilbert,sentence-similarity,['stsb_multi_mt'],134.7M (Est),514.0,2022-03-02,197,,768
+h4c5/sts-camembert-base,camembert,feature-extraction,['stsb_multi_mt'],110.6M,422.01,2024-02-26,196,,768
+symanto/sn-xlm-roberta-base-snli-mnli-anli-xnli,xlm-roberta,sentence-similarity,"['SNLI', 'MNLI', 'ANLI', 'XNLI']",278.0M,1060.68,2022-03-02,195,,768
+rfahlevih/sentence-transformer-all-mpnetv2-resume-span-classifier,mpnet,sentence-similarity,"['s2orc', 'flax-sentence-embeddings/stackexchange_xml', 'ms_marco', 'gooaq', 'yahoo_answers_topics', 'code_search_net', 'search_qa', 'eli5', 'snli', 'multi_nli', 'wikihow', 'natural_questions', 'trivia_qa', 'embedding-data/sentence-compression', 'embedding-data/flickr30k-captions', 'embedding-data/altlex', 'embedding-data/simple-wiki', 'embedding-data/QQP', 'embedding-data/SPECTER', 'embedding-data/PAQ_pairs', 'embedding-data/WikiAnswers']",109.5M,417.68,2025-05-15,195,,768
+mik3ml/multilingual-e5-large-ita,xlm-roberta,sentence-similarity,[],559.9M,2135.86,2024-11-12,194,,1024
+kasraarabi/finetuned-caption-embedding,mpnet,sentence-similarity,[],109.5M,417.68,2025-02-07,194,,768
+Muennighoff/SGPT-1.3B-weightedmean-nli-bitfit,gpt_neo,sentence-similarity,[],1.34B (Est),5114.63,2022-03-02,193,,2048
+altaidevorg/bge-m3-distill-8l,xlm-roberta,sentence-similarity,[],366.2M,1397.01,2025-01-19,193,,1024
+lighteternal/stsb-xlm-r-greek-transfer,xlm-roberta,sentence-similarity,[],278.1M (Est),1060.73,2022-03-02,192,,768
+antoinelouis/biencoder-distilcamembert-mmarcoFR,camembert,sentence-similarity,['unicamp-dl/mmarco'],68.1M,259.78,2023-05-22,191,,768
+DiTy/bi-encoder-russian-msmarco,bert,sentence-similarity,['unicamp-dl/mmarco'],177.9M,678.48,2024-04-16,190,,768
+sentence-transformers/gtr-t5-xxl,t5,sentence-similarity,[],4.86B,9281.88,2022-03-02,188,,768
+Shitao/bge-m3,xlm-roberta,sentence-similarity,[],567.8M,2165.86,2024-01-27,188,,1024
+manu/sentence_croissant_alpha_v0.4,llama,sentence-similarity,['manu/embedding_data_v2_100k'],1.28B,2441.21,2024-04-27,188,,2048
+kevinkrahn/shlm-grc-en,hlm,sentence-similarity,[],94.8M,361.74,2024-05-29,188,,768
+kornwtp/ConGen-WangchanBERT-Small,bert,sentence-similarity,[],28.8M (Est),109.76,2023-05-11,187,,512
+JoshELambert/illegal,mpnet,text-classification,[],109.5M (Est),417.72,2023-07-06,184,,768
+danieleff/hubert-base-cc-sentence-transformer,bert,sentence-similarity,[],110.6M (Est),422.04,2023-02-26,183,,768
+tomaarsen/setfit-absa-bge-small-en-v1.5-restaurants-aspect,bert,text-classification,['tomaarsen/setfit-absa-semeval-restaurants'],33.4M (Est),127.33,2023-12-04,182,,384
+odunola/sentence-transformers-bible-reference-final,mpnet,feature-extraction,['odunola/bible-reference-sentence-pair'],109.5M (Est),417.73,2023-06-18,181,,768
+Dqdung205/medical_vietnamese_embedding,new,sentence-similarity,['Dqdung205/medical-vietnamese-qa'],305.4M,1164.9,2025-09-13,181,,768
+sartifyllc/African-Cross-Lingua-Embeddings-Model,bert,sentence-similarity,[],470.9M,1798.72,2024-04-16,180,,768
+JJTsao/fine-tuned_movie_retriever-bge-base-en-v1.5,bert,feature-extraction,[],109.5M,417.66,2025-05-05,180,,768
+deepmodal/embeddinggemma-300m-ko,gemma3_text,sentence-similarity,[],302.9M,1173.36,2025-10-27,180,,768
+dimitriz/st-greek-media-bert-base-uncased,bert,sentence-similarity,[],112.9M,430.79,2023-04-29,178,,768
+maastrichtlawtech/monobert-legal-french,camembert,text-classification,['maastrichtlawtech/lleqa'],110.6M,422.02,2024-06-04,178,,768
+amin/medical_embedding_1,bert,sentence-similarity,[],33.4M,127.28,2025-06-08,178,,384
+emillykkejensen/EmbeddingGemma-Scandi-300m,gemma3_text,sentence-similarity,['DDSC/nordic-embedding-training-data'],302.9M,1173.36,2025-09-17,178,,768
+efederici/sentence-BERTino,distilbert,sentence-similarity,[],67.6M (Est),257.82,2022-03-27,175,,768
+ciCic/paraphrase-multilingual-MiniLM-L12-v2-sts-2d-matryoshka,bert,sentence-similarity,[],117.7M,448.83,2024-04-12,175,,384
+anhtld/VN-Law-Embedding,xlm-roberta,sentence-similarity,[],278.0M,1060.67,2025-03-06,174,,768
+Madnesss/fine-tune-all-MiniLM-L6-v2,bert,sentence-similarity,[],22.7M (Est),86.68,2023-06-11,173,,384
+Saegus/sentence-camembert-large-mean-pooling,camembert,sentence-similarity,[],336.7M,1284.3,2024-08-22,173,,1024
+IoannisKat1/legal-bert-base-uncased-new,bert,sentence-similarity,[],109.5M,1670.65,2025-09-13,171,,768
+sentence-transformers/nli-roberta-base,roberta,sentence-similarity,[],124.6M,475.51,2022-03-02,169,,768
+ferrisS/german-english-bge-m3,xlm-roberta,sentence-similarity,[],360.6M,1375.56,2025-02-19,169,,1024
+xlreator/snomed-biobert,bert,sentence-similarity,[],108.3M,413.19,2024-05-26,168,,768
+projecte-aina/ST-NLI-ca_paraphrase-multilingual-mpnet-base,xlm-roberta,sentence-similarity,[],278.1M (Est),1060.72,2023-11-07,167,,768
+am-azadi/bilingual-embedding-small_Fine_Tuned,bilingual,sentence-similarity,[],117.7M,448.83,2025-02-19,167,,384
+flax-sentence-embeddings/multi-qa_v1-MiniLM-L6-cls_dot,bert,sentence-similarity,[],22.7M (Est),86.68,2022-03-02,166,,384
+duongttr/job-candidiate-matching-sentbert,bert,sentence-similarity,[],108.6M (Est),414.37,2023-05-05,164,,384
+blemond/RAG_press_multilingual_e5_large,xlm-roberta,sentence-similarity,[],559.9M,2135.86,2025-09-09,164,,1024
+sentence-transformers/nli-bert-large,bert,sentence-similarity,[],335.1M,1278.51,2022-03-02,163,,1024
+DMetaSoul/sbert-chinese-general-v2-distill,bert,sentence-similarity,[],45.6M (Est),173.84,2022-04-02,163,,768
+alvperez/skill-sim-model,mpnet,sentence-similarity,[],109.5M,417.68,2025-05-21,163,,768
+sentence-transformers/bert-large-nli-cls-token,bert,sentence-similarity,[],335.1M,1278.51,2022-03-02,157,,1024
+rainjay/sbert_nlp_corom_sentence-embedding_chinese-base-ecom,bert,sentence-similarity,[],102.3M (Est),390.19,2023-05-17,157,,768
+sdadas/mmlw-retrieval-e5-base,xlm-roberta,sentence-similarity,[],278.0M,530.35,2023-10-18,156,,768
+gmunkhtur/paraphrase-mongolian-minilm-mn_v2,bert,sentence-similarity,[],117.7M,448.83,2025-01-09,155,,384
+ssmits/Qwen2.5-7B-Instruct-embed-base,qwen2,text-classification,[],7.07B,13486.17,2024-11-24,154,,3584
+l3cube-pune/malayalam-sentence-bert-nli,bert,sentence-similarity,[],237.6M (Est),906.27,2023-03-04,151,,768
+tomaarsen/setfit-absa-bge-small-en-v1.5-restaurants-polarity,bert,text-classification,['tomaarsen/setfit-absa-semeval-restaurants'],33.4M (Est),127.33,2023-12-04,150,,384
+quantisan/setfit-minilm-l3-v2-cw-ndc-subsectors-v1,bert,text-classification,[],17.4M,66.34,2025-03-13,150,,384
+isolation-forest/setfit-absa-polarity,bert,text-classification,[],29.2M,111.37,2024-04-16,149,,312
+isolation-forest/setfit-absa-aspect,bert,text-classification,[],29.2M,111.37,2024-04-16,147,,312
+kimseongsan/ko-sbert-384-reduced,bert,sentence-similarity,[],110.6M,423.12,2025-10-15,146,,384
+stjiris/bert-large-portuguese-cased-legal-mlm-nli-sts-v1,bert,sentence-similarity,"['stjiris/portuguese-legal-sentences-v0', 'assin', 'assin2', 'stsb_multi_mt', 'stjiris/IRIS_sts']",334.4M,1275.67,2023-01-06,145,,1024
+karakastarik/bert-base-turkish-128k-uncased-spelling-correction,bert,sentence-similarity,[],184.4M (Est),703.34,2023-03-31,145,,16
+antonypamo/RRFSAVANTMADE,bert,sentence-similarity,[],22.7M,173.31,2025-10-17,145,,384
+upskyy/kf-deberta-multitask,deberta-v2,sentence-similarity,[],185.3M,706.85,2024-01-14,144,,768
+ferrisS/german-english-multilingual-e5-small,bert,sentence-similarity,[],40.0M,152.42,2025-02-19,144,,384
+michaelfeil/Qwen3-Embedding-0.6B-auto,qwen3,feature-extraction,[],595.8M,1136.39,2025-06-06,144,,1024
+meedan/paraphrase-filipino-mpnet-base-v2,xlm-roberta,sentence-similarity,[],278.1M (Est),1060.73,2022-04-04,143,,768
+ronanki/ml_use_512_MNR_10-2022-07-17_14-22-50,distilbert,sentence-similarity,[],135.1M (Est),515.5,2022-07-18,143,,512
+jjprietotorres/labse-persuasion-detection-agnostic,bert,text-classification,[],470.9M,1796.47,2025-11-02,143,,768
+KatjaK/gnd_retriever_full,xlm-roberta,sentence-similarity,[],567.8M,2165.86,2025-07-14,142,,1024
+flax-sentence-embeddings/all_datasets_v3_roberta-large,roberta,sentence-similarity,[],355.4M (Est),1355.71,2022-03-02,141,,1024
+Den4ikAI/sbert_large_mt_ru_retriever,bert,sentence-similarity,[],426.9M (Est),1628.66,2023-08-08,141,,1024
+nickprock/setfit-italian-hate-speech,bert,text-classification,[],109.9M,419.37,2023-03-23,140,,768
+pavanmantha/bge-base-en-bioembed,bert,sentence-similarity,[],109.5M,417.66,2024-08-08,140,,768
+adlumal/auslaw-embed-v1.0,bert,sentence-similarity,['umarbutler/open-australian-legal-corpus'],33.4M (Est),127.32,2024-01-02,139,,384
+hetbhagatji09/Job-resume-match-model,bert,sentence-similarity,[],22.7M,86.65,2025-11-02,139,,384
+cath1616/similar_word_corse_fine_tunig_model,bert,sentence-similarity,[],116.8M,890.86,2025-11-04,139,,768
+pritamdeka/S-Bluebert-snli-multinli-stsb,bert,sentence-similarity,[],109.5M (Est),417.72,2022-03-02,138,,768
+antonkirk/retrieval-mpnet-dot-finetuned-gpt-4o-mini-synthetic-dataset,mpnet,sentence-similarity,[],109.5M,417.68,2024-09-03,137,,768
+jonny9f/food_embeddings,mpnet,sentence-similarity,[],109.5M,417.68,2025-01-18,137,,768
+spartan8806/atles-champion-embedding,mpnet,sentence-similarity,['sentence-transformers/stsb'],109.5M,417.68,2025-11-15,137,,768
+sentence-transformers/xlm-r-large-en-ko-nli-ststb,xlm-roberta,sentence-similarity,[],559.9M,2135.86,2022-03-02,135,,1024
+universalml/Nepali_Embedding_Model,xlm-roberta,sentence-similarity,[],559.9M,2135.86,2024-09-24,135,,1024
+Samizie/avia-MiniLM-L12-v2,bert,sentence-similarity,[],33.4M,127.28,2025-09-25,135,,384
+jhgan/ko-sroberta-sts,roberta,sentence-similarity,[],110.6M (Est),422.06,2022-03-02,134,,768
+sentence-transformers/distilroberta-base-msmarco-v1,roberta,sentence-similarity,[],82.1M,313.28,2022-03-02,133,,768
+Kwaipilot/OASIS-code-embedding-1.5B,qwen2,sentence-similarity,[],1.54B,2944.44,2025-03-11,133,,1536
+intfloat/mmE5-mllama-11b-instruct,mllama,zero-shot-image-classification,[],10.64B,20335.31,2025-02-13,132,,4096
+bi-matrix/G-MATRIX-Embedding-v1,new,sentence-similarity,['nlpai-lab/ko-triplet-v1.0'],305.4M,1164.9,2024-11-19,131,,768
+MPA/sambert,bert,sentence-similarity,[],184.3M,703.24,2024-01-31,128,,768
+omarelsayeed/QA_Search,bert,sentence-similarity,[],11.5M,44.07,2023-12-19,127,,256
+mini1013/master_item_top_fd_flat,xlm-roberta,text-classification,[],278.0M,1060.67,2025-05-08,127,,768
+cnmoro/portuguese-bge-m3,xlm-roberta,sentence-similarity,[],349.3M,1332.48,2025-07-28,127,,1024
+Roflmax/merged_full-bge_03-07,xlm-roberta,sentence-similarity,[],567.8M,2165.86,2025-04-06,126,,1024
+ddobokki/klue-roberta-small-nli-sts,roberta,sentence-similarity,[],68.1M,259.76,2022-03-02,124,,768
+haophancs/bge-m3-financial-matryoshka,xlm-roberta,sentence-similarity,[],567.8M,2165.86,2024-06-22,124,,1024
+weizhou03/nomic-embed-text-v1.5,nomic_bert,text-classification,[],136.7M,521.6,2025-08-07,124,,768
+Muennighoff/SGPT-125M-weightedmean-nli-bitfit,gpt_neo,sentence-similarity,[],137.8M (Est),525.65,2022-03-02,123,,768
+TUKE-DeutscheTelekom/slovakbert-skquad-mnlr,roberta,sentence-similarity,[],124.6M,475.5,2023-02-17,123,,768
+nickprock/mmarco-bert-base-italian-uncased,bert,sentence-similarity,['unicamp-dl/mmarco'],109.9M,419.37,2023-05-18,123,,768
+mjaliz/xml-base-gis-basalam-1MQ,xlm-roberta,sentence-similarity,[],559.9M,2135.86,2025-08-25,123,,1024
+RagN/ABSA-aspect,mpnet,text-classification,[],109.5M,417.68,2024-01-31,122,,768
+RagN/ABSA-polarity,mpnet,text-classification,[],109.5M,417.68,2024-01-31,122,,768
+omarelshehy/arabic-english-sts-matryoshka-v2.0,xlm-roberta,sentence-similarity,[],559.9M,2135.86,2024-10-16,122,,1024
+ggrn/e5-small-v2,bert,feature-extraction,[],33.4M (Est),127.32,2023-06-21,121,,384
+AkshitaS/bhasha-embed-v0,bert,sentence-similarity,[],237.6M,906.23,2024-06-24,121,,768
+Voicelab/sbert-large-cased-pl,bert,sentence-similarity,['Wikipedia'],355.1M (Est),1354.71,2022-04-13,120,,1024
+patent/sbert-all-MiniLM-L6-v2,bert,sentence-similarity,[],22.7M (Est),86.68,2023-11-04,120,,384
+CC-AI-Labs/sharks-triplet-hsm-bert-base-uncased-2025-04,bert,sentence-similarity,[],109.5M,417.66,2025-04-24,120,,768
+rawsh/multi-qa-MiniLM-BERT-Tiny-distill-L-2_H-128_A-cos-v1,bert,sentence-similarity,[],4.4M (Est),16.75,2023-06-05,119,,128
+johnnas12/e5-galaxy-finetuned,bert,sentence-similarity,[],109.5M,417.66,2025-09-29,119,,768
+Lajavaness/bilingual-document-embedding,bilingual,sentence-similarity,[],567.8M,2165.86,2024-06-29,118,,1024
+SteveTran/ob_semantic_model,new,sentence-similarity,[],305.4M,1164.9,2025-07-25,118,,768
+Yoonyoul/fine-tuned-e5-small-drugproduct,bert,feature-extraction,['drug_product_similarity_train'],117.7M,448.83,2025-10-27,118,,384
+nthakur/contriever-base-msmarco,bert,sentence-similarity,[],109.5M (Est),417.71,2022-06-09,117,,768
+cnmoro/snowflake-arctic-embed-m-v2.0-cpu,gte,sentence-similarity,[],305.4M,1164.9,2025-01-22,117,,768
+SeppeV/roberta_TSDAE,roberta,sentence-similarity,[],355.4M,1355.63,2025-04-01,116,,1024
+truro7/vn-law-embedding,xlm-roberta,sentence-similarity,['truro7/vn-law-questions-and-corpus'],278.0M,1060.67,2024-09-07,115,,768
+nonola/portuguese-bge-m3,xlm-roberta,sentence-similarity,[],349.3M,1332.48,2024-11-27,115,,1024
+LamaDiab/MiniLM-256BATCH-V6Data-SemanticEngine,bert,sentence-similarity,[],22.7M,173.31,2025-11-16,115,,384
+Bylaw/convention-collective-sentence-transformer,camembert,sentence-similarity,[],336.7M,1284.3,2024-03-25,114,,1024
+upskyy/gte-base-korean,new,sentence-similarity,[],305.4M,1164.9,2024-08-08,114,,768
+UMCU/SapBERT-from-PubMedBERT-fulltext_bf16,bert,sentence-similarity,[],109.5M,208.84,2025-07-18,114,,768
+unsloth/embeddinggemma-300m-qat-q8_0-unquantized,gemma3_text,sentence-similarity,[],302.9M,1173.36,2025-09-04,114,,768
+Muennighoff/SGPT-125M-weightedmean-msmarco-specb-bitfit,gpt_neo,sentence-similarity,[],137.8M (Est),525.65,2022-03-02,113,,768
+Mihaiii/Ivysaur,bert,sentence-similarity,['Mihaiii/qa-assistant'],22.7M,86.65,2024-04-27,113,,384
+gbyuvd/ChemEmbed-v01,bert,sentence-similarity,['COCONUTDB'],22.7M,86.65,2024-06-27,112,,768
+LamaDiab/MiniLM-V10Data-128BATCH-SemanticEngine,bert,sentence-similarity,[],22.7M,779.89,2025-11-21,112,,384
+spartan8806/atles,mpnet,sentence-similarity,[],109.5M,435.68,2025-11-14,111,,768
+isy-thl/multilingual-e5-base-course-skill-tuned,xlm-roberta,sentence-similarity,[],278.0M,1060.67,2024-07-11,109,,768
+mini1013/master_domain,roberta,text-classification,[],110.6M,422.0,2024-09-24,109,,768
+marianodo/ContrastiveLoss,mpnet,sentence-similarity,[],109.5M (Est),417.73,2023-05-05,108,,768
+stjiris/bert-large-portuguese-cased-legal-tsdae-gpl-nli-sts-MetaKD-v1,bert,sentence-similarity,"['stjiris/portuguese-legal-sentences-v0', 'assin', 'assin2', 'stsb_multi_mt']",334.4M,1275.67,2023-03-03,107,,1024
+d0rj/e5-small-en-ru,xlm-roberta,sentence-similarity,[],44.8M,170.9,2023-09-21,107,,384
+smartcat/SRBedding-base-v1,xlm-roberta,,"['smartcat/serbian_qa', 'smartcat/ms_marco_sr', 'smartcat/natural_quesions_sr', 'smartcat/squad_sr']",278.0M,1060.67,2024-10-10,107,,768
+ddobokki/klue-roberta-base-nli-sts,roberta,sentence-similarity,[],110.6M,422.0,2022-10-25,106,,768
+michaelfeil/Qwen3-Embedding-4B-auto,qwen3,feature-extraction,[],4.02B,7670.97,2025-06-06,106,,2560
+jonny9f/food_embeddings2,mpnet,sentence-similarity,[],109.5M,417.68,2025-03-22,105,,768
+nthakur/dragon-plus-context-encoder,bert,sentence-similarity,"['wikipedia', 'bookcorpus', 'ms_marco']",109.5M (Est),417.71,2023-08-16,104,,768
+desarrolloasesoreslocales/bert-leg-al-setfit,roberta,text-classification,[],184.3M,703.25,2024-04-09,104,,768
+nthakur/dragon-plus-query-encoder,bert,sentence-similarity,"['wikipedia', 'bookcorpus', 'ms_marco']",109.5M (Est),417.71,2023-08-16,103,,768
+dunzhang/stella-large-zh-v3-1792d,bert,sentence-similarity,[],326.4M (Est),1244.93,2024-02-17,103,,1792
+LazarusNLP/all-nusabert-large-v4,bert,sentence-similarity,"['indonli', 'indolem/indo_story_cloze', 'unicamp-dl/mmarco', 'miracl/miracl', 'nthakur/swim-ir-monolingual', 'LazarusNLP/multilingual-NLI-26lang-2mil7-id', 'SEACrowd/wrete', 'SEACrowd/indolem_ntp', 'khalidalt/tydiqa-goldp', 'SEACrowd/facqa', 'indonesian-nlp/lfqa_id', 'jakartaresearch/indoqa', 'jakartaresearch/id-paraphrase-detection']",336.7M,1284.41,2024-05-19,103,,1024
+vaios-stergio/all-mpnet-base-v2-dblp-aminer-180k-pairs,mpnet,sentence-similarity,[],109.5M,417.68,2025-10-23,103,,768
+danjohnvelasco/filipino-sentence-roberta-v1,roberta,,['newsph_nli'],109.1M (Est),416.2,2022-04-07,101,,768
+copenlu/spiced,mpnet,sentence-similarity,[],109.5M (Est),417.73,2022-10-11,101,,768
+BlueAvenir/sti_cyber_security_model_updated,xlm-roberta,sentence-similarity,[],278.1M (Est),1060.72,2023-06-12,101,,768
+dell-research-harvard/lt-wikidata-comp-zh,bert,sentence-similarity,[],102.3M,390.14,2023-08-10,101,,768
+aminhaeri/risk-embed,bert,sentence-similarity,[],108.9M,415.41,2025-04-07,100,,768
+kathaem/bert-base-chinese-sentence-transformer-xnli-zh,bert,,['xnli'],102.3M (Est),390.2,2023-05-10,98,,768
+hothanhtienqb/mind_map_blog_model,bert,sentence-similarity,[],117.7M,448.83,2024-10-30,98,,384
+JINSUP/bge-m3-ko-axriv-agent-part-2025,xlm-roberta,sentence-similarity,[],567.8M,2165.86,2025-11-21,98,,1024
+Cloyne/vietnamese-sbert-v3,roberta,sentence-similarity,[],135.0M,515.0,2024-11-04,97,,768
+redis/langcache-embed-v3-mini-experimental,bert,sentence-similarity,[],22.6M,43.05,2025-10-08,97,,384
+sobamchan/bert-base-uncased-no-mrl,bert,sentence-similarity,['sentence-transformers/all-nli'],109.5M,417.66,2025-11-19,97,,768
+mboth/distil-eng-quora-sentence,distilbert,sentence-similarity,[],66.4M (Est),253.19,2022-03-02,96,,768
+alfaneo/jurisbert-base-portuguese-sts,bert,sentence-similarity,[],108.9M,415.53,2022-07-04,96,,768
+kornwtp/simcse-model-phayathaibert,camembert,sentence-similarity,[],277.5M (Est),1058.56,2023-12-22,96,,768
+fgaim/tielectra-bi-encoder,electra,sentence-similarity,[],13.5M,51.45,2024-04-04,96,,256
+mrm8488/distilroberta-base-ft-allnli-matryoshka-768-64-1e-256bs,roberta,sentence-similarity,[],82.1M,313.27,2024-06-04,96,,768
+trmteb/turkish-embedding-model-fine-tuned,bert,sentence-similarity,"['trmteb/msmarco-tr_fine_tuning_dataset', 'trmteb/fiqa-tr_fine_tuning_dataset', 'trmteb/scifact-tr_fine_tuning_dataset', 'trmteb/nfcorpus-tr_fine_tuning_dataset', 'trmteb/multinli_tr_fine_tuning_dataset', 'trmteb/snli_tr_fine_tuning_dataset', 'trmteb/stsb-tr', 'trmteb/wmt16_en_tr_fine_tuning_dataset', 'trmteb/quora-tr_fine_tuning_dataset', 'trmteb/xnli_tr_fine_tuning_dataset']",110.6M,421.99,2025-05-19,96,,768
+Day1Kim/Qwen3-Embedding-0.6B-Korean,qwen3,sentence-similarity,[],595.8M,2272.74,2025-07-13,95,,1024
+sentence-transformers/quora-distilbert-base,distilbert,sentence-similarity,[],66.4M,253.16,2022-03-02,94,,768
+inkoziev/sbert_synonymy,bert,sentence-similarity,['inkoziev/paraphrases'],29.2M (Est),111.4,2022-10-22,94,,312
+Hulyyy/req-quality-setfit-hintaware-dict,bert,text-classification,[],22.7M,86.65,2025-10-26,94,,384
+sobamchan/bert-base-uncased-mrl-768-512-256-128-64,bert,sentence-similarity,['sentence-transformers/all-nli'],109.5M,417.66,2025-11-19,94,,768
+mini1013/master_item_top_ps_flat,xlm-roberta,text-classification,[],278.0M,1060.67,2025-05-21,93,,768
+vrnP66/finetuned-embedding-model,xlm-roberta,sentence-similarity,['vrnP66/Inhouse_Devanagari'],597.0M,2277.53,2025-10-28,93,,1024
+jordyvl/scibert_scivocab_uncased_sentence_transformer,bert,sentence-similarity,[],109.9M,419.33,2024-02-04,92,,768
+fgaim/tiroberta-bi-encoder,roberta,sentence-similarity,[],124.6M,475.51,2024-04-04,92,,768
+Maluong/my-retriever-model,roberta,sentence-similarity,[],135.0M,1030.0,2025-11-10,92,,768
+arinze/address-match-abp-v5,bert,sentence-similarity,[],22.8M (Est),86.79,2022-12-01,91,,64
+LamaDiab/MiniLM-V6Data-SemanticEngine,bert,sentence-similarity,[],22.7M,259.96,2025-11-15,91,,384
+Omartificial-Intelligence-Space/Arabic-MiniLM-L12-v2-all-nli-triplet,bert,feature-extraction,['Omartificial-Intelligence-Space/Arabic-NLi-Triplet'],117.7M,448.83,2024-06-25,90,,384
+msbayindir/turkish-legal-bert-base-uncased-stsb-v1-sts,bert,sentence-similarity,['msbayindir/legal_stsb_dataset'],110.6M,421.99,2025-02-01,90,,768
+TimKond/S-PubMedBert-MedQuAD,bert,sentence-similarity,[],109.5M,417.67,2022-06-09,89,,768
+sdadas/mmlw-e5-base,xlm-roberta,sentence-similarity,[],278.0M,1060.67,2023-11-17,89,,768
+vaios-stergio/all-mpnet-base-v2-dblp-aminer-50k-triplets-64,mpnet,sentence-similarity,[],109.5M,417.68,2025-11-12,89,,768
+snowdere/trainer_topic,bert,text-classification,[],22.7M,86.65,2024-06-18,88,,384
+Sinaof1381/Persian_Sentence_Embedding,xlm-roberta,sentence-similarity,[],559.9M,2135.86,2024-11-13,88,,1024
+pablosi/bge-m3-trained,xlm-roberta,sentence-similarity,['pablosi/boe_sintetic_question_context'],567.8M,2165.86,2024-11-16,88,,1024
+fajayi/nomi-name-encoder,bert,sentence-similarity,[],117.7M,448.83,2025-07-22,88,,384
+l3cube-pune/tamil-sentence-bert-nli,bert,sentence-similarity,[],237.6M (Est),906.27,2023-03-04,87,,768
+mrm8488/multilingual-e5-large-ft-sts-spanish-matryoshka-768-64-5e,xlm-roberta,sentence-similarity,[],559.9M,2135.86,2024-06-01,87,,1024
+Chernoffface/fs-setfit-multilable-model,bert,text-classification,[],117.7M,448.83,2024-10-09,87,,384
+michaelfeil/embeddinggemma-300m,gemma3_text,sentence-similarity,[],302.9M,1173.36,2025-09-04,87,,768
+hetbhagatji09/Job-resume-ner-match-model,bert,sentence-similarity,[],22.7M,86.65,2025-11-12,87,,384
+bpHigh/Setfit-FakeNews-en,bert,text-classification,[],22.7M (Est),86.68,2023-03-18,86,,384
+thuan9889/llama_embedding_model_v1,bert,sentence-similarity,[],22.7M,86.65,2024-01-30,86,,384
+dbourget/philai-embeddings-v1.1,bert,sentence-similarity,[],335.1M,1278.51,2024-03-30,86,,1024
+LazarusNLP/all-nusabert-base-v4,bert,sentence-similarity,"['indonli', 'indolem/indo_story_cloze', 'unicamp-dl/mmarco', 'miracl/miracl', 'nthakur/swim-ir-monolingual', 'LazarusNLP/multilingual-NLI-26lang-2mil7-id', 'SEACrowd/wrete', 'SEACrowd/indolem_ntp', 'khalidalt/tydiqa-goldp', 'SEACrowd/facqa', 'indonesian-nlp/lfqa_id', 'jakartaresearch/indoqa', 'jakartaresearch/id-paraphrase-detection']",110.6M,422.09,2024-05-15,86,,768
+wilfredomartel/embeddinggemma-300m-legal-spanish-100k,gemma3_text,sentence-similarity,['wilfredomartel/rvzrtx600k20250828'],302.9M,1173.36,2025-09-10,86,,768
+newmindai/TurkEmbed4STS-Static,model2vec,,[],64.0M,244.14,2025-04-21,85,,256
+somosnlp-hackathon-2022/bertin-roberta-base-finetuning-esnli,roberta,sentence-similarity,['hackathon-pln-es/nli-es'],124.7M (Est),475.56,2022-03-28,84,,768
+sukantan/all-MiniLM-L6-v2-ftlegal-v1,bert,sentence-similarity,['sukantan/nyaya-st-training'],22.7M (Est),86.68,2023-06-25,84,,384
+vahoaka/sentence-transformers-model-vahoaka-v1,bert,sentence-similarity,[],117.7M,448.83,2025-11-19,84,,384
+rahmanfadhil/indobert-finetuned-indonli,bert,sentence-similarity,['indonli'],124.5M (Est),474.77,2023-01-22,83,,768
+jangedoo/all-MiniLM-L6-v2-nepali,bert,sentence-similarity,"['wikimedia/wikipedia', 'momo22/eng2nep', 'wisewizer/nepali-news', 'NepaliAI/Nepali-Health-Fact']",22.7M,86.65,2024-08-18,83,,384
+C10X/Qwen3-Embedding-TurboX.v2,model2vec,,[],155.3M,296.18,2025-06-15,83,,1024
+InstalilyAI/synonym-transformer-3phase,bert,sentence-similarity,[],22.7M,86.65,2025-08-26,83,,384
+LAMDEC/gte-pgm-pairs,new,sentence-similarity,[],305.4M,1164.9,2025-11-08,83,,768
+ramdane/jurimodel,xlm-roberta,sentence-similarity,[],278.0M,1060.67,2023-01-23,82,,768
+Santp98/SBERT-pairs-bert-base-spanish-wwm-cased,bert,sentence-similarity,['Santp98/query_generated-title-secop2'],109.9M,419.07,2024-04-10,82,,768
+narraticlabs/MiniLM-L6-european-union,bert,sentence-similarity,[],107.0M,408.21,2024-05-31,82,,384
+antoinelouis/french-me5-large,xlm-roberta,sentence-similarity,[],342.0M,1304.6,2024-10-06,82,,1024
+gromoboy/qwen3_06b_items_matcher,qwen3,sentence-similarity,[],595.8M,2272.74,2025-07-28,82,,1024
+alunadiderot/setfit-e5-base-category-classifier_v2,xlm-roberta,text-classification,[],278.0M,1060.67,2025-08-21,82,,768
+qhoxie/embeddinggemma-model2vec-256d,model2vec,,[],65.5M,124.87,2025-09-04,82,,256
+along26/DistillKLDivLoss_manglish-iban-sentence-transformer,roberta,sentence-similarity,[],82.1M,313.27,2025-11-10,81,,768
+bigscience/sgpt-bloom-7b1-msmarco,bloom,sentence-similarity,[],7.07B (Est),26963.1,2022-08-26,80,,4096
+nomic-ai/nomic-embed-text-v1-ablated,nomic_bert,sentence-similarity,[],136.7M (Est),521.62,2024-01-15,78,,768
+tomerRest/line_item_embeddings,bert,sentence-similarity,[],22.7M,86.65,2025-06-17,78,,384
+Saidakmal/uz_embeddinggemma-300m,gemma3_text,sentence-similarity,['sentence-transformers/natural-questions'],302.9M,1173.36,2025-09-08,78,,768
+DejanX13/Javne_Nabavke_embedding_1000,xlm-roberta,sentence-similarity,[],559.9M,2135.86,2025-06-23,77,,1024
+EmmanuelEA/eea-embedding-gemma,gemma3_text,sentence-similarity,[],302.9M,1173.36,2025-09-05,77,,768
+easonanalytica/cnm-multilingual-small-v2,bert,sentence-similarity,[],117.7M,448.83,2025-11-04,77,,384
+HJUNN/bge-m3b-Art-Therapy-embedding-fine-tuning,xlm-roberta,sentence-similarity,[],567.8M,2165.86,2025-11-13,77,,1024
+LamaDiab/MiniLM-V7-128BATCH-V6Data-SemanticEngine,bert,sentence-similarity,[],22.7M,693.24,2025-11-17,77,,384
+sentence-transformers/nli-bert-base,bert,sentence-similarity,[],109.5M,417.67,2022-03-02,76,,768
+Mihaiii/gte-micro-v4,bert,sentence-similarity,[],19.2M,73.11,2024-04-22,76,,384
+leeloolee/intention,new,sentence-similarity,[],306.0M,1167.17,2024-09-07,76,,768
+tcepi/sts_bertimbau,bert,sentence-similarity,[],108.9M,415.53,2024-10-23,75,,768
+Leo1212/longformer-base-4096-sentence-transformers-all-nli-stsb-quora-nq,longformer,sentence-similarity,"['sentence-transformers/all-nli', 'sentence-transformers/stsb', 'sentence-transformers/quora-duplicates', 'sentence-transformers/natural-questions']",148.7M,567.12,2024-11-11,75,,768
+flax-sentence-embeddings/all_datasets_v4_mpnet-base,mpnet,sentence-similarity,[],109.5M (Est),417.72,2022-03-02,74,,768
+menadsa/S-PubMedBERT,bert,sentence-similarity,[],109.5M (Est),417.71,2022-11-18,74,,768
+antoinelouis/biencoder-mMiniLMv2-L6-mmarcoFR,xlm-roberta,sentence-similarity,['unicamp-dl/mmarco'],107.0M,408.16,2023-05-22,74,,384
+Byunghwee/roberta_belief_finetuned,roberta,sentence-similarity,[],124.6M,475.51,2025-02-02,74,,768
+tomaarsen/mpnet-base-nli,mpnet,sentence-similarity,[],109.5M,417.68,2024-02-22,73,,768
+denniscraandijk/dutch-bge-m3,xlm-roberta,sentence-similarity,[],351.1M,1339.4,2025-02-12,73,,1024
+FremyCompany/BioLORD-STAMB2-v1,mpnet,sentence-similarity,['FremyCompany/BioLORD-Dataset'],109.5M (Est),417.74,2022-10-20,72,,768
+upskyy/e5-small-korean,bert,sentence-similarity,[],117.7M,448.83,2024-08-09,72,,384
+sivarohit2002/qwen06b_bi-e5-ft-weighted,bert,sentence-similarity,[],109.5M,417.66,2025-10-02,72,,768
+sentence-transformers/msmarco-bert-co-condensor,bert,sentence-similarity,[],109.5M,417.67,2022-03-02,71,,768
+sentence-transformers/msmarco-distilbert-multilingual-en-de-v2-tmp-trained-scratch,distilbert,sentence-similarity,[],134.7M,513.98,2022-03-02,71,,768
+avemio/German-RAG-BGE-M3-MERGED-x-SNOWFLAKE-ARCTIC-HESSIAN-AI,xlm-roberta,sentence-similarity,['avemio/German-RAG-EMBEDDING-TRIPLES-HESSIAN-AI'],567.8M,2165.86,2024-12-05,71,,1024
+lwolfrum2/careerbert-g,bert,sentence-similarity,[],109.9M,419.36,2025-02-26,71,,768
+sentence-transformers/nli-distilbert-base,distilbert,sentence-similarity,[],66.4M,253.16,2022-03-02,70,,768
+Omartificial-Intelligence-Space/Arabic-mpnet-base-all-nli-triplet,mpnet,sentence-similarity,['Omartificial-Intelligence-Space/Arabic-NLi-Triplet'],109.5M,417.68,2024-06-15,70,,768
+snunlp/KR-SBERT-Medium-extended-klueNLItriplet_PARpair_QApair-klueSTS,bert,sentence-similarity,['klue/klue'],117.1M,446.64,2024-07-31,70,,768
+woodx/Qwen3-Embedding-0.6B-SGLang,qwen3,feature-extraction,[],595.8M,2272.74,2025-06-07,70,,1024
+LamaDiab/STSBMiniLM-V9Data-256BATCH-SemanticEngine,bert,sentence-similarity,[],22.7M,606.58,2025-11-20,70,,384
+Voicelab/sbert-base-cased-pl,bert,sentence-similarity,['Wikipedia'],124.5M (Est),474.79,2022-04-11,69,,768
+FremyCompany/BioLORD-2023-S,mpnet,sentence-similarity,"['FremyCompany/BioLORD-Dataset', 'FremyCompany/AGCT-Dataset']",109.5M (Est),417.74,2024-02-12,69,,768
+KoonJamesZ/sentence-transformers-nina-thai-v3,xlm-roberta,sentence-similarity,[],278.0M,1060.67,2024-06-27,68,,768
+abragin/ruBert-style-base,bert,sentence-similarity,[],178.3M,680.21,2025-02-25,68,,768
+joeportnoy/resume-match-ml,bert,sentence-similarity,[],22.7M,173.31,2025-06-06,68,,384
+EMBO/negative_sampling_pmb,bert,feature-extraction,['EMBO/soda-vec-data-full_pmc_title_abstract_paired'],109.5M,417.66,2025-11-10,68,,768
+yosuaw/all-MiniLM-L6-v2,bert,sentence-similarity,"['s2orc', 'flax-sentence-embeddings/stackexchange_xml', 'ms_marco', 'gooaq', 'yahoo_answers_topics', 'code_search_net', 'search_qa', 'eli5', 'snli', 'multi_nli', 'wikihow', 'natural_questions', 'trivia_qa', 'embedding-data/sentence-compression', 'embedding-data/flickr30k-captions', 'embedding-data/altlex', 'embedding-data/simple-wiki', 'embedding-data/QQP', 'embedding-data/SPECTER', 'embedding-data/PAQ_pairs', 'embedding-data/WikiAnswers']",22.7M,86.66,2024-04-03,67,,384
+WhereIsAI/UAE-Code-Large-V1,bert,feature-extraction,['WhereIsAI/github-issue-similarity'],335.1M,639.27,2024-05-03,67,,1024
+Catchy1282/GradientBoosting_model_1_samples_per_label,mpnet,text-classification,[],109.5M,417.68,2024-08-09,67,,768
+Omartificial-Intelligence-Space/AraEuroBert-210M,eurobert,feature-extraction,[],211.8M,807.83,2025-03-11,67,,768
+rufimelo/Legal-BERTimbau-sts-base-ma-v2,bert,sentence-similarity,"['assin', 'assin2', 'stsb_multi_mt', 'rufimelo/PortugueseLegalSentences-v0']",108.9M,415.53,2022-09-19,66,,768
+Collab-uniba/github-issues-preprocessed-mpnet-st-e10,mpnet,sentence-similarity,[],109.5M (Est),417.73,2023-07-04,66,,768
+latterworks/ollama-embeddings,bert,sentence-similarity,[],22.7M,86.65,2025-03-14,66,,384
+Catchy1282/GradientBoosting_model_3_samples_per_label,mpnet,text-classification,[],109.5M,417.68,2024-08-09,65,,768
+Catchy1282/GradientBoosting_model_5_samples_per_label,mpnet,text-classification,[],109.5M,417.68,2024-08-09,65,,768
+bwang0911/jev2-legal,mpnet,sentence-similarity,"['sentence-transformers/coliee', 'bwang0911/legal_qa_v1', 'bwang0911/law_stackexchange', 'bwang0911/legal_lens_nli', 'bwang0911/cuad_qa', 'bwang0911/privacy_qa', 'bwang0911/legal_case_summarization', 'bwang0911/aus_legal_qa']",109.5M,417.68,2024-11-06,65,,768
+gihong99/qwen3-embedding-ko-v1,qwen3,sentence-similarity,[],665.4M,1269.25,2025-11-11,65,,1024
+Roflmax/bge-m3-legal-ru-updata,xlm-roberta,sentence-similarity,[],567.8M,2165.86,2025-11-12,65,,1024
+efederici/sentence-it5-small,t5,sentence-similarity,[],35.3M (Est),134.77,2022-03-27,64,,512
+LazarusNLP/simcse-indoroberta-base,roberta,sentence-similarity,['LazarusNLP/wikipedia_id_20230520'],124.6M,475.51,2023-05-30,64,,768
+greatakela/gnlp_hw1_encoder,roberta,sentence-similarity,[],82.1M,313.27,2025-03-08,64,,768
+truro7/hcmus_handbook,xlm-roberta,sentence-similarity,[],278.0M,1060.67,2025-07-26,64,,768
+Desalegnn/Desu-snowflake-arctic-embed-l-v2.0-finetuned-amharic-45k,xlm-roberta,sentence-similarity,['Desalegnn/amharic-passage-retrieval-dataset'],567.8M,2165.86,2025-09-22,64,,1024
+sentence-transformers/bert-base-wikipedia-sections-mean-tokens,bert,sentence-similarity,[],109.5M,417.67,2022-03-02,63,,768
+infgrad/stella-base-zh-v3-1792d,bert,sentence-similarity,[],103.5M (Est),394.69,2024-02-17,63,,1792
+manu/sentence_croissant_alpha_v0.2,llama,sentence-similarity,[],1.28B,2441.21,2024-03-15,63,,2048
+CC-AI-Labs/nord-triplet-hsm-bert-base-uncased,bert,sentence-similarity,[],109.5M,417.66,2024-03-27,63,,768
+gerald29/setfit-bge-small-v1.5-sst2-8-shot-introduction,bert,text-classification,[],33.4M,127.28,2025-03-19,63,,384
+tomaarsen/Qwen3-Embedding-0.6B-18-layers,qwen3,sentence-similarity,"['sentence-transformers/natural-questions', 'sentence-transformers/gooaq', 'sentence-transformers/wikipedia-en-sentences']",438.5M,836.33,2025-06-06,63,,1024
+Nextcloud-AI/multilingual-e5-large-instruct,xlm-roberta,feature-extraction,[],559.9M,1067.95,2024-09-27,62,,1024
+potsu-potsu/medembed-base-biomedical-matryoshka,bert,sentence-similarity,[],109.5M,417.66,2025-06-09,62,,768
+KhaledReda/all-MiniLM-L6-v17-pair_score,bert,sentence-similarity,['KhaledReda/pairs_three_scores_v13_synonyms_added'],22.7M,86.65,2025-10-15,62,,384
+cnmoro/custom-model2vec-tokenlearn-small,model2vec,,[],2.6M,9.75,2025-10-26,62,,256
+clips/mfaq,xlm-roberta,sentence-similarity,['clips/mfaq'],278.1M (Est),1060.74,2022-03-02,61,,768
+lewtun/my-awesome-setfit-model,mpnet,sentence-similarity,[],109.5M (Est),417.72,2022-09-18,61,,768
+uaritm/multilingual_en_ru_uk,xlm-roberta,sentence-similarity,"['ted_multi', 'Helsinki-NLP/tatoeba_mt']",278.1M (Est),1060.72,2022-09-22,61,,768
+h2oai/embeddinggemma-300m,gemma3_text,sentence-similarity,[],302.9M,1173.36,2025-09-16,61,,768
+infgrad/Jasper-Token-Compression-600M,qwen3,sentence-similarity,[],607.3M,1158.39,2025-11-14,61,,2048
+JohanHeinsen/Old_News_Segmentation_SBERT_V0.1,bert,sentence-similarity,[],109.5M,417.66,2025-05-16,60,,768
+KFST/XLMRoberta-en-da-sv-nb,xlm-roberta,sentence-similarity,[],278.0M,1060.67,2024-02-22,59,,768
+AHDMK/Sentence-BioBert-snli,bert,sentence-similarity,[],108.3M,413.19,2024-03-18,59,,768
+shtilev/medical_embedded_v3,xlm-roberta,sentence-similarity,[],278.0M,1060.67,2025-05-10,59,,768
+yassine123Z/EmissionFactor-mapper2-v2,bert,text-classification,[],33.4M,127.28,2025-09-26,59,,384
+LAMDEC/gemma-pgm-pairs,gemma3_text,sentence-similarity,[],302.9M,1173.36,2025-11-08,59,,768
+sentence-transformers/distilroberta-base-msmarco-v2,roberta,sentence-similarity,[],82.1M,313.27,2022-03-02,58,,768
+rufimelo/Legal-BERTimbau-sts-large,bert,sentence-similarity,"['assin', 'assin2', 'rufimelo/PortugueseLegalSentences-v0']",334.4M,1275.67,2022-07-25,58,,1024
+LazarusNLP/simcse-indobert-base,bert,sentence-similarity,[],124.4M,474.73,2023-05-27,58,,768
+Xenova/jina-embeddings-v2-base-de,bert,feature-extraction,[],80.4M (Est),306.76,2024-01-29,58,,768
+Collab-uniba/fprime-binary-setfit,mpnet,text-classification,[],109.5M,417.68,2024-10-22,58,,768
+Cloyne/sup-SimCSE-VietNamese-phobert-base,roberta,sentence-similarity,[],135.0M,515.0,2024-10-29,58,,768
+seregadgl/sts_v11,bert,sentence-similarity,['seregadgl/data_cross_gpt_139k'],128.3M,489.62,2025-06-16,58,,768
+jegormeister/robbert-v2-dutch-base-mqa-finetuned,roberta,sentence-similarity,['clips/mqa'],116.8M (Est),445.49,2022-04-11,57,,768
+avsolatorio/all-MiniLM-L6-v2-MEDI-MTEB-triplet-final,bert,sentence-similarity,[],22.7M,86.65,2024-07-14,57,,384
+Xavarary/mpnet-base-all-medium-triplet,roberta,sentence-similarity,['sentence-transformers/all-nli'],82.1M,313.27,2024-09-23,57,,768
+LamaDiab/MiniLM-V9Data-256BATCH-SemanticEngine,bert,sentence-similarity,[],22.7M,519.93,2025-11-21,57,,384
+LamaDiab/MiniLM-V10Data-256BATCH-SemanticEngine,bert,sentence-similarity,[],22.7M,519.93,2025-11-21,57,,384
+eduardofv/stsb-m-mt-es-distiluse-base-multilingual-cased-v1,distilbert,sentence-similarity,['stsb_multi_mt'],134.7M (Est),514.0,2022-03-02,56,,768
+silverjam/jina-embeddings-v2-base-zh,bert,feature-extraction,[],160.8M,306.75,2024-06-05,56,,768
+philipp-zettl/MTGEmb-small,clip,sentence-similarity,[],151.3M,577.12,2025-11-06,56,,512
+ulysses-camara/legal-bert-pt-br,Unknown,,[],108.9M (Est),415.59,2022-05-31,55,,768
+stjiris/bert-large-portuguese-cased-legal-mlm-mkd-nli-sts-v1,bert,sentence-similarity,"['stjiris/portuguese-legal-sentences-v0', 'assin', 'assin2', 'stsb_multi_mt']",334.4M,1275.67,2023-01-20,55,,1024
+Omartificial-Intelligence-Space/Arabic-labse-Matryoshka,bert,sentence-similarity,['Omartificial-Intelligence-Space/Arabic-NLi-Triplet'],470.9M,1798.72,2024-06-16,55,,768
+ontology/EnergyBert,bert,sentence-similarity,[],109.8M,418.7,2024-08-05,55,,768
+axondendriteplus/Legal-Embed-bge-base-en-v1.5,bert,sentence-similarity,[],109.5M,417.66,2025-05-24,55,,768
+Albertdebeauvais/all-MiniLM-L6-v2_cotes,bert,sentence-similarity,[],22.7M,86.65,2025-10-31,55,,384
+Sbhatti33/sbert_model,bert,sentence-similarity,"['s2orc', 'flax-sentence-embeddings/stackexchange_xml', 'ms_marco', 'gooaq', 'yahoo_answers_topics', 'code_search_net', 'search_qa', 'eli5', 'snli', 'multi_nli', 'wikihow', 'natural_questions', 'trivia_qa', 'embedding-data/sentence-compression', 'embedding-data/flickr30k-captions', 'embedding-data/altlex', 'embedding-data/simple-wiki', 'embedding-data/QQP', 'embedding-data/SPECTER', 'embedding-data/PAQ_pairs', 'embedding-data/WikiAnswers']",22.7M,86.65,2025-11-11,55,,384
+friedrichor/Unite-Base-Qwen2-VL-7B,qwen2_vl,feature-extraction,['friedrichor/Unite-Base-Retrieval-Train'],8.29B,15814.62,2025-05-21,54,,3584
+Blablablab/multilingual-style-representation,xlm-roberta,sentence-similarity,[],559.9M,2135.86,2025-09-15,54,,1024
+zafonair/e5-turkish-base,xlm-roberta,sentence-similarity,[],559.9M,2135.86,2025-11-02,52,,1024
+Muennighoff/SGPT-125M-weightedmean-msmarco-specb,gpt_neo,sentence-similarity,[],137.8M (Est),525.66,2022-03-02,51,,768
+eduardofv/stsb-m-mt-es-distilbert-base-uncased,Unknown,sentence-similarity,['stsb_multi_mt'],66.4M (Est),253.19,2022-03-02,51,,768
+praisethefool/human_tech-fields-multilabelclassifier,mpnet,text-classification,[],109.5M,417.68,2025-05-03,51,,768
+tudorizer/distilroberta-ai-job-embeddings,roberta,sentence-similarity,['tudorizer/ai-job-embedding-finetuning'],82.1M,313.27,2025-07-10,51,,768
+yosriku/congen-indobert-lite-base,albert,sentence-similarity,[],11.7M,46.83,2025-10-28,51,,768
+flax-sentence-embeddings/stackoverflow_mpnet-base,mpnet,sentence-similarity,[],109.5M (Est),417.72,2022-03-02,50,,768
+recobo/agri-sentence-transformer,bert,sentence-similarity,[],220.1M (Est),839.43,2022-03-02,50,,768
+neeva/query2query,bert,sentence-similarity,[],22.7M (Est),86.69,2022-09-22,50,,384
+jeonseonjin/embedding_BAAI-bge-m3,xlm-roberta,sentence-similarity,[],567.8M,2165.86,2024-09-22,50,,1024
+bijaygurung/stella_en_400M_v5,new,sentence-similarity,[],435.2M,1752.23,2024-09-30,50,,1024
+Ganaraj/rgveda-embedding-gemma,gemma3_text,sentence-similarity,[],302.9M,1173.36,2025-10-27,50,,768
+faodl/model_cca_multilabel_mpnet-65max-data-augmented-v03,xlm-roberta,text-classification,[],278.0M,1060.67,2025-11-04,50,,768
+IoannisKat1/multilingual-e5-large-ft-new,xlm-roberta,sentence-similarity,[],559.9M,8543.42,2025-11-10,50,,1024
+PrabalAryal/Sentence_Transformer_v0.0.4,bert,sentence-similarity,[],117.7M,448.83,2025-11-17,50,,384
+andersborges/model2vecdk-stem,Unknown,,['DDSC/nordic-embedding-training-data'],48.6M,185.31,2025-11-20,50,,256
+Ahmedhisham/queen_of_embedded_egy_20k,bert,sentence-similarity,[],117.7M,448.83,2025-11-21,50,,384
+LazarusNLP/all-indo-e5-small-v3,bert,sentence-similarity,"['indonli', 'indolem/indo_story_cloze', 'unicamp-dl/mmarco', 'miracl/miracl', 'LazarusNLP/multilingual-NLI-26lang-2mil7-id', 'SEACrowd/wrete', 'SEACrowd/indolem_ntp', 'khalidalt/tydiqa-goldp', 'SEACrowd/facqa', 'indonesian-nlp/lfqa_id', 'jakartaresearch/indoqa', 'jakartaresearch/id-paraphrase-detection']",117.7M,448.83,2024-02-12,49,,384
+melino2000/product-torob-matching,distilbert,sentence-similarity,[],134.7M,513.98,2025-03-12,49,,768
+michaelfeil/Qwen3-Embedding-8B-auto,qwen3,feature-extraction,[],7.57B,14433.51,2025-06-06,49,,4096
+mancer146/embeddinggemma-300m-haystack-contrastive-thin-fixed,gemma3_text,sentence-similarity,[],302.9M,1173.36,2025-10-27,49,,768
+Enno-Ai/bge-m3,xlm-roberta,sentence-similarity,[],567.8M,2165.86,2024-02-08,48,,1024
+manu/sentence_croissant_alpha_v0.3,llama,sentence-similarity,[],1.28B,2441.21,2024-04-26,48,,2048
+clips/e5-small-v2-t2t-nl,bert,sentence-similarity,"['clips/beir-nl-mmarco', 'clips/beir-nl-hotpotqa', 'clips/beir-nl-fever']",33.2M,63.32,2025-09-10,48,,384
+tavakolih/all-MiniLM-L6-v2-pubmed-full,bert,sentence-similarity,['pubmed'],22.7M (Est),86.68,2022-09-17,47,,384
+nixiesearch/nixie-suggest-small-v1,bert,sentence-similarity,[],33.4M (Est),127.32,2023-08-27,47,,384
+seroe/bge-m3-turkish-triplet-matryoshka-v2,xlm-roberta,sentence-similarity,['seroe/vodex-turkish-triplets-large'],567.8M,2165.86,2025-06-17,47,,1024
+Tushar0505/fine-tuned-legal-bert,bert,sentence-similarity,[],109.5M,417.66,2025-09-10,47,,768
+imageomics/trait2vec,mpnet,sentence-similarity,['imageomics/char-sim-data'],109.5M,418.43,2025-10-26,47,,256
+andersborges/model2vecdk,Unknown,,['DDSC/nordic-embedding-training-data'],48.0M,183.27,2025-11-19,47,,256
+jegormeister/setfit-model,bert,sentence-similarity,[],109.2M (Est),416.39,2022-12-08,46,,768
+bongsoo/kpf-sbert-v1.1,bert,sentence-similarity,[],114.0M (Est),435.05,2023-01-13,46,,768
+tum-nlp/NegMPNet,mpnet,sentence-similarity,['tum-nlp/cannot-dataset'],109.5M (Est),417.73,2023-07-14,46,,768
+dpanea/skill-assignment-transformer,new,sentence-similarity,[],434.1M,1656.14,2025-06-27,46,,1024
+Roflmax/bge-m3-russian-legal,xlm-roberta,sentence-similarity,[],567.8M,2165.86,2025-11-11,46,,1024
+sentence-transformers/xlm-r-base-en-ko-nli-ststb,xlm-roberta,sentence-similarity,[],278.0M,1060.68,2022-03-02,45,,768
+LLukas22/all-MiniLM-L12-v2-embedding-all,bert,sentence-similarity,"['squad', 'newsqa', 'LLukas22/cqadupstack', 'LLukas22/fiqa', 'LLukas22/scidocs', 'deepset/germanquad', 'LLukas22/nq']",33.4M (Est),127.32,2023-02-07,45,,384
+myrkur/sentence-transformer-parsbert-fa,bert,sentence-similarity,['Gholamreza/pquad'],162.8M,621.21,2024-06-09,45,,768
+seongil-dn/bge-m3-further-large-v2-150,xlm-roberta,sentence-similarity,[],567.8M,2165.86,2025-03-20,45,,1024
+hilabs/termmap_semantic_model,bert,sentence-similarity,[],22.7M,86.65,2025-09-24,45,,384
+julian-schelb/SPhilBerta-emb-lat-intertext-v1,roberta,sentence-similarity,['latin-intertextuality'],135.2M,515.75,2025-10-01,45,,768
+tnguy564/qwen-geospatial-embedder,bert,sentence-similarity,[],117.7M,448.83,2025-10-29,45,,384
+LazarusNLP/all-indobert-base,bert,sentence-similarity,"['indonli', 'indolem/indo_story_cloze', 'unicamp-dl/mmarco', 'miracl/miracl', 'SEACrowd/wrete', 'SEACrowd/indolem_ntp', 'khalidalt/tydiqa-goldp', 'SEACrowd/facqa']",124.4M,474.73,2024-01-25,44,,768
+pawan2411/address-emnet,mpnet,sentence-similarity,[],109.5M,417.68,2024-07-27,44,,768
+GreenNode/GreenNode-Embedding-Large-VN-Mixed-V1,xlm-roberta,sentence-similarity,['GreenNode/GreenNode-Table-Markdown-Retrieval'],567.8M,2165.86,2025-04-11,44,,1024
+seroe/Qwen3-Embedding-0.6B-turkish-triplet-matryoshka-v2,qwen3,sentence-similarity,['seroe/vodex-turkish-triplets-large'],595.8M,2272.74,2025-06-16,44,,1024
+Fremtind/norsbert4-base,Unknown,sentence-similarity,"['Fremtind/all-nli-norwegian', 'NbAiLab/ndla_parallel_paragraphs']",148.9M,568.05,2025-09-23,44,,640
+KhaledReda/all-MiniLM-L6-v18-pair_score,bert,sentence-similarity,['KhaledReda/pairs_three_scores_v14_tag_sim_synonyms_added'],22.7M,953.2,2025-10-20,44,,384
+brjezierski/sentence-embeddings-similarity-distill-consistency,bert,sentence-similarity,[],33.4M (Est),127.32,2023-10-18,43,,384
+SeanLee97/mxbai-embed-large-v1-nli-matryoshka,bert,sentence-similarity,[],335.1M,1278.51,2024-03-15,43,,3072
+JohanHeinsen/PE_efterlyst_gender,bert,text-classification,[],109.5M,417.66,2025-10-31,43,,768
+framp/Qwen3-Embedding-TurboX-ie-hf,model2vec,,[],38.8M,74.05,2025-11-04,43,,256
+marma/sentence-bert-swedish-cased,bert,sentence-similarity,[],124.7M,475.68,2025-11-07,43,,768
+LAMDEC/qwen-pgm-pairs,qwen3,sentence-similarity,[],595.8M,2272.74,2025-11-08,43,,1024
+SetFit/test-setfit-sst2,bert,text-classification,[],22.7M (Est),86.68,2023-11-28,42,,384
+AhmedBadawy11/bge-base-ar-v1.5-finetuned,bert,sentence-similarity,[],109.5M,417.66,2024-08-17,42,,768
+winderfeld/cc-uffs-ppc-ft-test-multiqa,mpnet,sentence-similarity,[],109.5M,417.68,2024-11-03,42,,768
+jebish7/MedEmbed-small-v0.1_MNR_1,bert,sentence-similarity,[],33.4M,127.28,2024-11-24,42,,384
+nickprock/csr-multi-sentence-BERTino-cv,distilbert,feature-extraction,['DeepMount00/CulturaViva-ITA'],67.6M,266.83,2025-07-02,42,,768
+xmanii/maux-gte-persian-v3-fp16,new,sentence-similarity,['mshojaei77/Persian_sft'],305.4M,582.46,2025-07-15,42,,768
+Hulyyy/req-quality-setfit-2,mpnet,text-classification,[],109.5M,417.68,2025-10-14,42,,768
+l3cube-pune/marathi-sentence-bert-nli,bert,sentence-similarity,[],237.6M (Est),906.27,2022-11-11,41,,768
+antoinelouis/dpr-xm,xmod,sentence-similarity,"['ms_marco', 'sentence-transformers/msmarco-hard-negatives']",852.5M,3252.43,2024-02-16,41,,768
+adeshkin/labse-kjh-ru,bert,sentence-similarity,[],470.9M,1798.72,2024-10-04,41,,768
+RepresentLM/RepresentLM-v1,bert,sentence-similarity,"['dell-research-harvard/headlines-semantic-similarity', 'dell-research-harvard/AmericanStories']",109.5M,417.66,2024-10-15,41,,768
+seongil-dn/bge-m3-3800_steps_v2_234,xlm-roberta,sentence-similarity,[],567.8M,2165.86,2025-03-19,41,,1024
+Albertdebeauvais/all-MiniLM-L6-v2_bibliographie,bert,sentence-similarity,[],22.7M,86.65,2025-09-25,41,,384
+sentence-transformers/xlm-r-100langs-bert-base-nli-mean-tokens,xlm-roberta,sentence-similarity,[],278.0M,1060.68,2022-03-02,40,,768
+sentence-transformers/xlm-r-bert-base-nli-mean-tokens,xlm-roberta,sentence-similarity,[],278.0M,1060.68,2022-03-02,40,,768
+SmartComponents/bge-micro-v2,bert,sentence-similarity,[],8.7M (Est),33.19,2024-02-15,40,,384
+zeta-alpha-ai/Zeta-Alpha-E5-Mistral,mistral,feature-extraction,[],7.11B,13642.59,2024-08-30,40,,4096
+alexshah/armembed,llama,feature-extraction,[],1.24B,4712.28,2025-05-05,40,,2048
+tikanosa/fine-tuned-sbert-prodi,bert,sentence-similarity,[],117.7M,448.83,2025-07-28,39,,384
+mudasir13cs/Field-adaptive-bi-encoder,bert,sentence-similarity,['cyberagent/crello'],22.7M,86.65,2025-08-21,39,,384
+dimitriz/st-greek-media-longformer-4096,longformer,sentence-similarity,[],150.0M,572.21,2023-04-29,38,,768
+antoinelouis/french-me5-small,bert,sentence-similarity,[],35.9M,137.06,2024-10-06,38,,384
+LamaDiab/MiniLM-SemanticEngine,bert,sentence-similarity,[],22.7M,86.65,2025-11-14,38,,384
+ceggian/sbert_standard_reddit_softmax,bert,sentence-similarity,[],109.5M (Est),417.71,2022-05-11,37,,768
+ceggian/sbert_pt_reddit_softmax_512,bert,sentence-similarity,[],109.5M (Est),417.71,2022-05-11,37,,768
+textgain/tags-allnli-GroNLP-bert-base-dutch-cased,bert,sentence-similarity,[],109.2M (Est),416.39,2023-02-23,37,,768
+amazon/sm-hackathon-actionability-9-multi-outputs-setfit-all-distilroberta-model-v0.2,roberta,text-classification,[],82.1M (Est),313.29,2023-08-24,37,,768
+stevenluo/bge-large-zh-v1.5-ft-v4,bert,sentence-similarity,[],325.5M,1241.81,2024-08-07,37,,1024
+SIRIS-Lab/affilgood-dense-retriever,xlm-roberta,sentence-similarity,[],559.9M,2135.88,2025-04-16,37,,1024
+sachinn1/xl-durel,xlm-roberta,,[],559.9M,2135.86,2025-06-02,37,,1024
+Bea-Taylor/objection_fine_tuned_4,bert,sentence-similarity,[],22.7M,86.65,2025-06-04,37,,384
+nmixx-fin/nmixx-bge-m3,xlm-roberta,sentence-similarity,['nmixx-fin/NMIXX_train'],567.8M,1082.95,2025-06-09,37,,1024
+GPL/scifact-msmarco-distilbert-gpl,distilbert,sentence-similarity,[],66.4M (Est),253.19,2022-03-02,36,,768
+radlab/polish-sts-v2,roberta,sentence-similarity,['radlab/polish-sts-dataset'],435.0M,1659.29,2023-04-28,36,,1024
+syubraj/sentence_similarity_nepali,bert,sentence-similarity,[],81.9M,312.49,2023-06-07,36,,768
+amazon/sm-hackathon-setfit-model,mpnet,text-classification,[],109.5M (Est),417.72,2023-08-23,36,,768
+amazon/sm-hackathon-actionability-9-multi-outputs-setfit-all-distilroberta-model-v0.1,roberta,text-classification,[],82.1M (Est),313.29,2023-08-24,36,,768
+hojzas/setfit-proj8-all-mpnet-base-v2,mpnet,text-classification,['hojzas/proj8-label2'],109.5M,417.68,2024-01-25,36,,768
+nasa-impact/nasa-ibm-st.38m,roberta,sentence-similarity,[],81.6M (Est),311.1,2024-03-12,36,,576
+webis/tiny-bert-ranker,bert,text-ranking,[],4.4M,16.74,2024-06-28,36,,128
+bwbayu/sbert_model_jobcv,distilbert,sentence-similarity,[],66.4M,253.16,2024-08-19,36,,768
+jarredparrett/all-MiniLM-L6-v2_tuned_on_deepparse_address_mutations_comb_3,bert,sentence-similarity,['jarredparrett/deepparse_address_mutations_comb_3'],22.7M,86.65,2024-12-12,36,,384
+andreaschari/bge-m3-RU_MMARCO_50_MIXED,xlm-roberta,sentence-similarity,['unicamp-dl/mmarco'],567.8M,2165.86,2025-04-23,36,,1024
+yoriis/GTE-tydi-quqa-haqa,bert,text-ranking,[],135.2M,515.75,2025-08-07,36,,768
+impresso-project/halloween_workshop_ocr_robust_preview,new,sentence-similarity,[],305.4M,1164.9,2025-10-23,36,,768
+along26/distilbert-base-manglish-multilingual-sentence-transformer,roberta,sentence-similarity,[],82.1M,313.27,2025-11-04,36,,768
+yosriku/exp2_ep3_bs128_lr2e5,albert,sentence-similarity,[],11.7M,46.83,2025-11-06,36,,768
+Muennighoff/SGPT-5.8B-weightedmean-msmarco-specb-bitfit,gptj,sentence-similarity,[],5.87B (Est),22406.74,2022-03-02,35,,4096
+Omartificial-Intelligence-Space/Arabic-all-nli-triplet-Matryoshka,xlm-roberta,sentence-similarity,['Omartificial-Intelligence-Space/Arabic-NLi-Triplet'],278.0M,1060.67,2024-06-14,35,,768
+simonosgoode/nomic_embed_fine_tune_law_1.5,nomic_bert,sentence-similarity,[],136.7M,521.6,2024-11-14,35,,768
+megavn/bge-m3-embeddings,xlm-roberta,sentence-similarity,[],567.8M (Est),2165.93,2025-07-08,35,,1024
+andyP/ro-sentence-transformers-v2,bert,sentence-similarity,['andyP/ro-paraphrase-bible'],115.1M,438.95,2025-07-25,35,,768
+Ponimash/gpt_text_embd,gpt2,sentence-similarity,[],129.1M,492.64,2024-09-05,34,,1024
+BlackBeenie/mdeberta-v3-base-sbert,deberta-v2,sentence-similarity,[],278.2M,1061.34,2024-09-21,34,,768
+Omartificial-Intelligence-Space/Semantic-Ar-Qwen-Embed-0.6B,qwen3,sentence-similarity,[],595.8M,2272.74,2025-06-06,34,,1024
+sergeyzh/rubert-tiny-lite,bert,sentence-similarity,"['IlyaGusev/gazeta', 'zloelias/lenta-ru', 'HuggingFaceFW/fineweb-2']",23.0M,87.9,2025-07-10,34,,256
+JALLAJ/5epo,bert,sentence-similarity,[],33.4M,127.28,2025-09-16,34,,384
+tntwj/trained_retriever,xlm-roberta,sentence-similarity,[],567.8M,2165.86,2025-10-09,34,,1024
+faodl/model_cca_multilabel_MiniLM-L12-v01,bert,text-classification,[],117.7M,448.83,2025-10-26,34,,384
+CATIE-AQ/camembert-base-embedding,camembert,sentence-similarity,"['CATIE-AQ/frenchSTS', 'CATIE-AQ/frenchNLI']",110.6M,422.01,2025-11-03,34,,768
+Adarsh921/multi_qa_mpnet,mpnet,sentence-similarity,"['flax-sentence-embeddings/stackexchange_xml', 'ms_marco', 'gooaq', 'yahoo_answers_topics', 'search_qa', 'eli5', 'natural_questions', 'trivia_qa', 'embedding-data/QQP', 'embedding-data/PAQ_pairs', 'embedding-data/Amazon-QA', 'embedding-data/WikiAnswers']",109.5M,417.68,2025-11-06,34,,768
+LamaDiab/V2MiniLM-SemanticEngine,bert,sentence-similarity,[],22.7M,86.65,2025-11-15,34,,384
+amazon/sm-hackathon-actionability-9-multi-outputs-setfit-all-roberta-large-model-v0.1,roberta,text-classification,[],355.4M (Est),1355.71,2023-08-24,33,,1024
+nasa-impact/nasa-smd-ibm-st,roberta,sentence-similarity,[],62.3M (Est),237.77,2023-12-11,33,,768
+BlackKakapo/cupidon-base-ro,xlm-roberta,sentence-similarity,['BlackKakapo/RoSTSC'],278.0M,1060.67,2025-03-22,33,,768
+impresso-project/halloween_workshop_ocr_robust_with_lux_preview,new,sentence-similarity,"['impresso-project/HistLuxAlign', 'fredxlpy/LuxAlign']",305.4M,1164.9,2025-10-23,33,,768
+andreinsardi/SciBERT-SolarPhysics-Search,bert,sentence-similarity,[],109.9M,419.33,2025-11-05,33,,768
+lewtun/setfit-ethos-multilabel-example,mpnet,sentence-similarity,[],109.5M (Est),417.73,2022-11-02,32,,768
+amrothemich/sapbert-sentence-transformers,bert,sentence-similarity,[],109.5M (Est),417.71,2023-08-02,32,,768
+amazon/sm-hackathon-actionability-9-multi-outputs-setfit-model-v0.1,mpnet,text-classification,[],109.5M (Est),417.72,2023-08-24,32,,768
+Mihaiii/Bulbasaur,bert,sentence-similarity,['Mihaiii/qa-assistant'],17.4M,66.34,2024-04-27,32,,384
+denniscraandijk/dutch-gte-multilingual-base,new,sentence-similarity,[],142.8M,544.92,2025-02-12,32,,768
+dqubit/FRIDA-F16,t5,feature-extraction,['ai-forever/solyanka'],823.4M,1570.54,2025-11-04,32,,1536
+faodl/model_cca_multilabel_MiniLM-L12-75max-data-augmented-labels-desc-v03,bert,text-classification,[],117.7M,448.83,2025-11-05,32,,384
+Renan1997/sentence-transformer,xlm-roberta,sentence-similarity,[],278.0M,4242.7,2025-11-09,32,,768
+JohanHeinsen/ENO_Runaway_Advertisement_classifier_2.0,bert,text-classification,[],109.5M,417.66,2025-11-18,32,,768
+Sahajtomar/German-semantic,bert,sentence-similarity,['sts'],335.8M (Est),1280.83,2022-03-02,31,,1024
+gabrielloiseau/LUAR-CRUD-sentence-transformers,roberta,sentence-similarity,[],82.1M,314.77,2024-10-11,31,,512
+lengocquangLAB/fine-tuned-jobtitle-embed,bert,sentence-similarity,[],117.7M,448.83,2025-09-10,31,,384
+yasserrmd/geo-gemma-300m-emb,gemma3_text,sentence-similarity,['GeoGPT-Research-Project/GeoGPT-QA'],302.9M,1173.36,2025-09-13,31,,768
+skygudanr/klue-roberta-base-klue-sts,roberta,sentence-similarity,[],110.6M,422.0,2025-10-31,31,,768
+IoannisKat1/all-MiniLM-L6-v2-ft-new,bert,sentence-similarity,[],22.7M,346.62,2025-11-11,31,,384
+IoannisKat1/bge-m3-ft-new,xlm-roberta,sentence-similarity,[],567.8M,8663.42,2025-11-12,31,,1024
+vasyz/Giga-Embeddings-instruct,gigarembed,feature-extraction,[],3.45B,13159.33,2025-11-12,31,,2048
+stjiris/bert-large-portuguese-cased-legal-tsdae-gpl-nli-sts-MetaKD-v0,bert,sentence-similarity,"['stjiris/portuguese-legal-sentences-v0', 'assin', 'assin2', 'stsb_multi_mt']",334.4M,1275.67,2023-03-03,30,,1024
+firqaaa/indo-sentence-bert-large,bert,sentence-similarity,[],335.1M,1278.51,2024-02-24,30,,2048
+prithivida/miniDense_arabic_v1,bert,sentence-similarity,"['MSMARCO', 'MIRACL', 'Wikipedia']",117.7M (Est),448.88,2024-07-30,30,,384
+Saegus/sentence-camembert-base,camembert,sentence-similarity,['stsb_multi_mt'],110.6M,422.01,2024-08-22,30,,768
+optimum-internal-testing/sentence-transformers-stsb-bert-tiny,bert,sentence-similarity,[],4.4M,16.73,2024-10-22,30,,128
+UMCU/SapBERT-UMLS-2020AB-all-lang-from-XLMR-ST,xlm-roberta,sentence-similarity,[],278.0M,1060.67,2025-07-18,30,,768
+faodl/model_cca_multilabel_MiniLM-L12-70prop-data-augmented-v02,bert,text-classification,[],117.7M,448.83,2025-10-28,30,,384
+yosriku/embeddinggemma-300m,gemma3_text,sentence-similarity,[],302.9M,1173.36,2025-10-29,30,,768
+raph145/paraphrase-multilingual-MiniLM-L12-v2,bert,sentence-similarity,[],117.7M,448.83,2025-10-31,30,,384
+CATIE-AQ/distilcamembert-base-embedding,camembert,sentence-similarity,"['CATIE-AQ/frenchSTS', 'CATIE-AQ/frenchNLI']",68.1M,259.77,2025-11-03,30,,768
+along26/distilbert-base-manglish-sentence-transformer,bert,sentence-similarity,[],22.7M,86.65,2025-11-04,30,,384
+JoaoVitorr/ifood-classification-model-v5,bert,text-classification,[],117.7M,448.83,2025-11-20,30,,384
+sentence-transformers/nli-bert-large-cls-pooling,bert,sentence-similarity,[],335.1M,1278.51,2022-03-02,29,,1024
+Omartificial-Intelligence-Space/Marbert-all-nli-triplet-Matryoshka,bert,sentence-similarity,['Omartificial-Intelligence-Space/Arabic-NLi-Triplet'],162.8M,621.21,2024-06-17,29,,768
+KennethTM/MiniLM-L6-danish-encoder-v2,bert,sentence-similarity,"['squad', 'eli5', 'sentence-transformers/embedding-training-data', 'KennethTM/gooaq_pairs_danish', 'sentence-transformers/gooaq', 'KennethTM/squad_pairs_danish', 'KennethTM/eli5_question_answer_danish']",22.7M,86.65,2024-06-26,29,,384
+EmanuelOrler/setfit-spanish-event-perspective,bert,text-classification,[],117.7M,448.83,2024-10-27,29,,384
+C10X/Qwen3-Embedding-TurboX,model2vec,,[],38.8M,74.05,2025-06-12,29,,256
+tomerRest/line_item_embeddings_,bert,sentence-similarity,[],22.7M,86.65,2025-06-13,29,,384
+luiggy2620/jina-v2-es-legal-embeddings,bert,sentence-similarity,[],138.8M,529.62,2025-07-24,29,,768
+Roflmax/bge-m3-cocktail-updata-04-06,xlm-roberta,sentence-similarity,[],567.8M,2165.86,2025-11-13,29,,1024
+MossaabDev/Quran_embed_V2.2,bert,sentence-similarity,[],117.7M,448.83,2025-11-14,29,,384
+krlng/sts-GBERT-bi-encoder,bert,sentence-similarity,[],335.7M,1280.78,2022-03-02,28,,1024
+sentence-transformers/distilbert-base-nli-max-tokens,distilbert,feature-extraction,[],66.4M,253.16,2022-03-02,28,,768
+uaritm/lik_neuro_202,bert,text-classification,[],117.7M (Est),448.88,2022-04-19,28,,384
+Netizine/icis_e5_mistral_embeddings_instruct,mistral,feature-extraction,[],7.11B,13562.54,2025-08-05,28,,4096

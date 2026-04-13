@@ -1,0 +1,17 @@
+datasets==3.6.0
+h5py==3.15.1
+huggingface_hub==0.35.1
+matplotlib==3.10.8
+mteb==1.38.32
+numpy==2.4.0
+pandas==2.3.3
+plotly==6.5.0
+PyYAML==6.0.2
+PyYAML==6.0.3
+Requests==2.32.5
+scikit_learn==1.8.0
+scipy==1.16.3
+sentence_transformers==4.1.0
+torch==2.7.1
+tqdm==4.67.1
+transformers==4.56.2
