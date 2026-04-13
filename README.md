@@ -12,7 +12,7 @@ If you find our work or the maps in this repository useful, please cite our pape
   booktitle = " Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
   publisher = "Association for Computational Linguistics",
   address   = "Stroudsburg, PA, USA",
-  year      =  2026,       = "arXiv [cs.CL]",
+  year      =  2026,
   url           = "[http://arxiv.org/abs/2602.08740](http://arxiv.org/abs/2602.08740)",
 }
 ```
