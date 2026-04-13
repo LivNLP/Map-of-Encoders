@@ -1,6 +1,7 @@
 # Map-of-Encoders
 This repository contains code and data used in our ACL 2026 paper titled [Map of Encoders – Mapping Sentence Encoders using Quantum Relative Entropy](https://arxiv.org/abs/2602.08740)
 
+![We create a map of 1100+ sentence encoder models where we measure the distance between two encoders using l1 distance measured in a feature space computed using Quantum Relative Entropy.](maps/intro.png)
 
 
 ## Environment
